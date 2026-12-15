@@ -170,6 +170,7 @@ python -m unittest discover -s tests -v
 models/flywheel.py               飞轮参数、J_s、J_t、角动量、转速
 models/gimbal.py                 旋转矩阵、坐标轴、框架运动学
 models/dgcmg.py                  双框架 CMG 角动量、力矩映射、反作用力矩、限位
+models/cmg.py                    CMG 公开入口（兼容导出，实现位于 dgcmg.py）
 tests/test_cmg.py                10 项 CMG 数值自检
 scripts/run_cmg_validation.py    导出图、CSV、JSON、README
 results/cmg_model/               本阶段报告/PPT 用结果
