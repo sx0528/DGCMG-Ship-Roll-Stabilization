@@ -16,8 +16,8 @@ DGCMG-Ship-Roll-Stabilization/
 ├── simulation/           波浪激励、仿真运行器、参数配置
 ├── visualization/        响应曲线、框架运动、性能分析；blender/ 为 3D 演示
 ├── modelica/             MWORKS Sysplorer 2026b Modelica 模型
-│   ├── components/
-│   └── tests/
+│   ├── ShipRoll.mo       线性单自由度横摇模型包
+│   └── README.md         模型结构与 Sysplorer 运行说明
 ├── matlab/               MATLAB R2026b / Simulink 模型与分析
 │   ├── controllers/
 │   ├── models/
@@ -31,7 +31,8 @@ DGCMG-Ship-Roll-Stabilization/
 │   └── processed/
 ├── results/              仿真结果与图表
 │   ├── figures/
-│   └── tables/
+│   ├── tables/
+│   └── ship_roll_baseline/  第一版 Python 仿真的报告/PPT 整理版
 ├── hardware/             硬件设计
 │   ├── cad/              AutoCAD 二维装配图与零件图
 │   ├── pcb/              KiCad / 电子设计
@@ -43,8 +44,133 @@ DGCMG-Ship-Roll-Stabilization/
 
 ## 说明
 
-- 当前为目录骨架，后续按研究进度逐步补充模型、代码、数据和文档。
+- 项目按研究进度逐步补充模型、代码、数据和文档。
 - `modelica/`、`matlab/`、`hardware/cad/` 等子目录用于区分不同工具链的产出。
+
+## 船舶横摇仿真（第一版）
+
+### 模型
+
+单自由度线性横摇方程：
+
+```text
+(I_roll + A_roll) * phi'' + B_roll * phi' + C_roll * phi = M_wave(t)
+```
+
+- `I_roll = m * k_xx^2`：船体横摇转动惯量
+- `A_roll = added_inertia_ratio * I_roll`：附加转动惯量
+- `C_roll = m * g * GM`：静稳性恢复刚度
+- `B_roll = 2 * zeta * sqrt(C_roll * (I_roll + A_roll))`：线性阻尼
+- 默认参数：`m = 1200 t`、`GM = 1.0 m`、`k_xx = 5.3 m`、附加惯量比 `0.2`、`zeta = 0.05`，固有周期约 `11.65 s`
+
+波浪扰动支持：
+
+- 规则波：给定波高 `H`、周期 `T`
+- 不规则波：JONSWAP 谱 + 随机相位叠加（`Hs`、`Tp`、`gamma`、随机种子）
+- 波浪力矩采用有效波倾角模型：`M_wave = C_roll * r * alpha_eff`，`r` 由 `--slope-reduction` 设置
+
+### 文件
+
+```text
+models/ship_roll.py                 横摇 ODE 右端项与 SciPy solve_ivp 封装
+simulation/parameters.py            船体横摇参数与固有周期计算
+simulation/wave_disturbance.py      规则波、JONSWAP 不规则波、波浪力矩
+simulation/simulation_runner.py     命令行仿真入口
+visualization/roll_response.py      横摇响应曲线绘制
+```
+
+### 运行
+
+在项目根目录执行：
+
+```powershell
+cd D:\DGCMG-Ship-Roll-Stabilization
+
+# 自由衰减：初始横摇 5°，仿真 60 s
+python -m simulation.simulation_runner --case free-decay --initial-roll 5 --t-end 60
+
+# 规则波：H = 2 m，T = 8 s，仿真 120 s
+python -m simulation.simulation_runner --case regular --wave-height 2 --wave-period 8 --t-end 120
+
+# 不规则波：Hs = 2 m，Tp = 8 s，随机种子 42
+python -m simulation.simulation_runner --case irregular --hs 2 --tp 8 --t-end 120 --seed 42
+
+# 共振工况：规则波周期取 T ≈ T_n，输出文件加 _resonant 后缀
+python -m simulation.simulation_runner --case regular --wave-height 2 --wave-period 11.647 --t-end 240 --tag resonant
+```
+
+也可以直接运行脚本：
+
+```powershell
+python simulation/simulation_runner.py --case regular
+```
+
+查看全部参数：
+
+```powershell
+python -m simulation.simulation_runner --help
+```
+
+常用参数：`--gm`、`--damping-ratio`、`--k-xx`、`--added-inertia-ratio`、`--mass`、`--slope-reduction`、`--depth`（有限水深）、`--tag`（输出后缀）。
+
+### 输出
+
+每次运行生成：
+
+```text
+data/processed/roll_response_<case>.csv       时间、横摇角、角速度、波面升高、波浪力矩
+results/figures/roll_response_<case>.png      横摇响应曲线
+results/tables/roll_summary_<case>.json       参数、波浪工况与统计结果
+```
+
+曲线包含三栏（自由衰减为单栏）：横摇角、波面升高、波浪力矩。
+
+### 默认算例结果
+
+| 工况 | 主要输入 | 最大 \|横摇\| | 末段最大 \|横摇\| | 说明 |
+|---|---|---:|---:|---|
+| 自由衰减 | 初始 5°，60 s | 5.00° | 1.67° | 阻尼比 0.05 |
+| 规则波 | H=2 m，T=8 s，120 s | 4.11° | 2.61° | 波浪周期偏离固有周期 |
+| 不规则波 | Hs=2 m，Tp=8 s，seed=42 | 4.10° | 2.81° | JONSWAP 100 个分量 |
+| 规则波共振 | H=2 m，T=11.647 s，240 s | 12.73° | 12.73° | 周期接近 T_n，响应显著放大 |
+
+末段统计取仿真后 40% 时间窗。
+
+### 报告/PPT 用导出
+
+第一版 Python 仿真的四个工况已统一导出到 [`results/ship_roll_baseline/`](results/ship_roll_baseline/README.md)：
+
+- `data/`：编号 01–04 的时域 CSV
+- `figures/`：编号 01–04 的响应曲线，以及 `05_all_cases_summary.png` 汇总对比图
+- `tables/`：各工况指标 JSON 与 `05_all_cases_summary.csv` 汇总表
+
+重新运行并导出可执行 `python scripts/export_ship_roll_baseline.py --run`；仅整理现有结果则去掉 `--run`。
+
+### 自检
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
+包含 4 项基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。
+
+### 局限
+
+- 目前为线性单自由度模型，未包含大倾角恢复力非线性、甲板上浪、参数激励和横摇-垂荡耦合。
+- 波浪力矩采用等效波倾角模型，`r` 为经验修正系数，后续可替换为 Froude-Krylov + 绕射/辐射水动力系数。
+- 尚未接入 DGCMG 控制力矩，后续在 `controllers/` 与 `simulation/` 中增加闭环模块。
+
+## MWORKS 横摇仿真
+
+与 Python 版同方程的 Modelica 包位于 `modelica/ShipRoll.mo`，包含：
+
+- 自由衰减测试台 `FreeDecayTest`（初始横摇 5°，60 s）
+- 规则波测试台 `RegularWaveTest`（H=2 m，T=8 s，120 s）
+- 近共振测试台 `RegularWaveResonantTest`（H=2 m，T=T_n，240 s）
+
+在 Sysplorer 2026b 中打开 `modelica/ShipRoll.mo`，展开 `ShipRoll → Tests` 即可运行。详细变量、预期结果和参数修改方式见 [`modelica/README.md`](modelica/README.md)。
+
+当前 MWORKS 版提供自由衰减和规则波；JONSWAP 不规则波仍由 Python 版 `--case irregular` 提供，`RollBody` 的 `M_wave` 输入可直接接后续不规则波模块。
 
 ## License
 

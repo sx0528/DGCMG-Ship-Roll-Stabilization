@@ -1,0 +1,52 @@
+{
+  "case": "regular",
+  "tag": "resonant",
+  "title": "规则波横摇响应（H = 2.0 m，T = 11.6 s）",
+  "parameters": {
+    "name": "Generic 1200 t ship",
+    "mass": 1200000.0,
+    "g": 9.81,
+    "gm": 1.0,
+    "k_xx": 5.3,
+    "added_inertia_ratio": 0.2,
+    "damping_ratio": 0.05,
+    "roll_inertia_kg_m2": 33708000.0,
+    "added_inertia_kg_m2": 6741600.0,
+    "effective_inertia_kg_m2": 40449600.0,
+    "restoring_coefficient_N_m_per_rad": 11772000.0,
+    "damping_coefficient_N_m_s_per_rad": 2182138.1514468784,
+    "natural_frequency_rad_per_s": 0.539470885113049,
+    "natural_period_s": 11.646940512578194
+  },
+  "simulation": {
+    "solver": "scipy.integrate.solve_ivp(RK45)",
+    "t_start_s": 0.0,
+    "t_end_s": 240.0,
+    "dt_s": 0.05,
+    "n_samples": 4801,
+    "max_step_s": 0.02,
+    "initial_roll_deg": 0.0,
+    "initial_rate_deg_s": 0.0
+  },
+  "wave": {
+    "type": "regular",
+    "height_m": 2.0,
+    "period_s": 11.647,
+    "phase_rad": 0.0,
+    "slope_reduction": 0.75,
+    "depth_m": null
+  },
+  "response": {
+    "max_abs_roll_deg": 12.726433192072841,
+    "rms_roll_deg": 7.883995578988553,
+    "max_positive_roll_deg": 12.721796042687172,
+    "max_negative_roll_deg": -12.726433192072841,
+    "steady_window_start_s": 144.0,
+    "steady_max_abs_roll_deg": 12.726433192072841,
+    "steady_rms_roll_deg": 8.863990034901901
+  },
+  "files": {
+    "csv": "D:\\DGCMG-Ship-Roll-Stabilization\\data\\processed\\roll_response_regular_resonant.csv",
+    "figure": "D:\\DGCMG-Ship-Roll-Stabilization\\results\\figures\\roll_response_regular_resonant.png"
+  }
+}
