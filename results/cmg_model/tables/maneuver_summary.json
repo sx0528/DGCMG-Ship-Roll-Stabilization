@@ -1,0 +1,12 @@
+{
+  "duration_s": 8.0,
+  "alpha_max_deg": 45.0,
+  "beta_max_deg": 29.999999999999996,
+  "max_abs_alpha_dot_rad_s": 0.30842513753404244,
+  "max_abs_beta_dot_rad_s": 0.20561675835602827,
+  "max_tau_red_norm_N_m": 271.77957556747947,
+  "max_tau_full_norm_N_m": 271.78220010881813,
+  "max_tau_diff_norm_N_m": 0.08167852792064978,
+  "max_abs_tau_diff_component_N_m": 0.07572132455614547,
+  "max_spin_momentum_norm_N_m_s": 750.0000000000001
+}

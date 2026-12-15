@@ -1,0 +1,156 @@
+[
+  {
+    "case": "ManeuverTest",
+    "quantity": "alpha",
+    "max_abs_error": 4.990452495690079e-13,
+    "reference_max_abs": 0.785398163397,
+    "normalized_error": 6.354041463638519e-13
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "beta",
+    "max_abs_error": 4.969080702466044e-13,
+    "reference_max_abs": 0.523598775598,
+    "normalized_error": 9.490245077045639e-13
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "alpha_dot",
+    "max_abs_error": 4.999611835643236e-13,
+    "reference_max_abs": 0.308425137534,
+    "normalized_error": 1.621013084606987e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "beta_dot",
+    "max_abs_error": 4.980876822102687e-13,
+    "reference_max_abs": 0.205616758356,
+    "normalized_error": 2.4224080089225578e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "alpha_ddot",
+    "max_abs_error": 4.988509605396985e-13,
+    "reference_max_abs": 0.242236536565,
+    "normalized_error": 2.0593547431513925e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "beta_ddot",
+    "max_abs_error": 4.998640390496689e-13,
+    "reference_max_abs": 0.161491024377,
+    "normalized_error": 3.0953053953186822e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "tau_red",
+    "max_abs_error": 4.995399649487808e-10,
+    "reference_max_abs": 201.78207391838527,
+    "normalized_error": 2.4756409489121895e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "tau_full",
+    "max_abs_error": 4.995115432393504e-10,
+    "reference_max_abs": 201.7823355782873,
+    "normalized_error": 2.4754968853334063e-12
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "H",
+    "max_abs_error": 4.998810254619457e-10,
+    "reference_max_abs": 750.0,
+    "normalized_error": 6.665080339492609e-13
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "H_red",
+    "max_abs_error": 4.999947122996673e-10,
+    "reference_max_abs": 750.0,
+    "normalized_error": 6.666596163995564e-13
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "singular_values",
+    "max_abs_error": 4.996536517865025e-10,
+    "reference_max_abs": 750.0000000000002,
+    "normalized_error": 6.662048690486698e-13
+  },
+  {
+    "case": "ManeuverTest",
+    "quantity": "roll_authority",
+    "max_abs_error": 4.992557478544768e-10,
+    "reference_max_abs": 750.0,
+    "normalized_error": 6.656743304726357e-13
+  },
+  {
+    "case": "SingularitySweep",
+    "quantity": "tau_map",
+    "max_abs_error": 3.9448764255212154e-09,
+    "reference_max_abs": 750.0,
+    "normalized_error": 5.259835234028287e-12
+  },
+  {
+    "case": "SingularitySweep",
+    "quantity": "singular_values",
+    "max_abs_error": 3.9448764255212154e-09,
+    "reference_max_abs": 750.0000000000002,
+    "normalized_error": 5.2598352340282854e-12
+  },
+  {
+    "case": "SingularitySweep",
+    "quantity": "roll_authority",
+    "max_abs_error": 3.9448764255212154e-09,
+    "reference_max_abs": 750.0,
+    "normalized_error": 5.259835234028287e-12
+  },
+  {
+    "case": "SingularitySweep",
+    "quantity": "rank_value",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 2.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "tau_map",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 750.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "singular_values",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 750.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "H",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 750.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "H_red",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 750.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "tau_red",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 0.0,
+    "normalized_error": 0.0
+  },
+  {
+    "case": "ZeroPoseTest",
+    "quantity": "tau_full",
+    "max_abs_error": 0.0,
+    "reference_max_abs": 0.0,
+    "normalized_error": 0.0
+  }
+]

@@ -32,7 +32,8 @@ DGCMG-Ship-Roll-Stabilization/
 ├── results/              仿真结果与图表
 │   ├── figures/
 │   ├── tables/
-│   └── ship_roll_baseline/  第一版 Python 仿真的报告/PPT 整理版
+│   ├── ship_roll_baseline/  第一版 Python 仿真的报告/PPT 整理版
+│   └── cmg_model/          双框架 CMG 本体 Python 验证与图表
 ├── hardware/             硬件设计
 │   ├── cad/              AutoCAD 二维装配图与零件图
 │   ├── pcb/              KiCad / 电子设计
@@ -152,13 +153,68 @@ results/tables/roll_summary_<case>.json       参数、波浪工况与统计结�
 python -m unittest discover -s tests -v
 ```
 
-包含 4 项基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。
+包含 4 项横摇基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。加上 CMG 的 10 项自检，当前 `tests/` 共 14 项。
 
 ### 局限
 
 - 目前为线性单自由度模型，未包含大倾角恢复力非线性、甲板上浪、参数激励和横摇-垂荡耦合。
 - 波浪力矩采用等效波倾角模型，`r` 为经验修正系数，后续可替换为 Froude-Krylov + 绕射/辐射水动力系数。
 - 尚未接入 DGCMG 控制力矩，后续在 `controllers/` 与 `simulation/` 中增加闭环模块。
+
+## 双框架 CMG 本体模型（Python 基准，阶段 1）
+
+阶段目标：先验证 CMG 本体的坐标系、角动量、输出力矩、奇异性和工作限位，
+**暂不接船体横摇，也不做控制闭环**。代码与结果分别位于：
+
+```text
+models/flywheel.py               飞轮参数、J_s、J_t、角动量、转速
+models/gimbal.py                 旋转矩阵、坐标轴、框架运动学
+models/dgcmg.py                  双框架 CMG 角动量、力矩映射、反作用力矩、限位
+tests/test_cmg.py                10 项 CMG 数值自检
+scripts/run_cmg_validation.py    导出图、CSV、JSON、README
+results/cmg_model/               本阶段报告/PPT 用结果
+docs/cmg_model/CMG建模过程详解.md  本阶段建模过程说明
+```
+
+关键口径与结果：
+
+- 飞轮采用方案 A：目标角动量 `h = 750 N·m·s`，按 CAD φ300×40 mm、22.8 kg
+  估算 `J_s = 0.2565 kg·m²`，所需等效转速约 **27,922 r/min**；
+- CAD 标注的 3000 r/min 只对应约 80.6 N·m·s（即使全部质量在轮缘也只有约
+  161 N·m·s），属于待修正项；
+- 外框 α 绕 z、内框 β 绕 x、飞轮自转轴沿内框 y；**横摇控制通道是 α**，
+  β 主要提供偏航通道并缩放横摇能力；
+- 力矩映射奇异值 `σ1 = h`、`σ2 = h|cosβ|`，β=±90° 时降为秩 1；
+- 验证误差：完整模型有限差分最大 1.64e-7 N·m，简化模型 6.11e-8 N·m。
+
+运行：
+
+```powershell
+python -m unittest discover -s tests -v
+python scripts/run_cmg_validation.py
+```
+
+结果说明见 [`results/cmg_model/README.md`](results/cmg_model/README.md)，
+建模过程见 [`docs/cmg_model/CMG建模过程详解.md`](docs/cmg_model/CMG建模过程详解.md)。
+MWORKS/Sysplorer 版 CMG 模型已完成互校：`modelica/CMG.mo` 通过 0 错误、
+0 警告检查，三个测试台与 Python 的最大相对误差约 `5.3e-12`，结果和 6 张对比图见
+[`results/modelica_validation_cmg/README.md`](results/modelica_validation_cmg/README.md)，
+建模与互校说明见 [`docs/cmg_model/MWORKS建模验证.md`](docs/cmg_model/MWORKS建模验证.md)。
+
+## MWORKS CMG 互校（阶段 1 完成）
+
+- 模型：`modelica/CMG.mo`（CMG 本体，含 `ManeuverTest`、`ZeroPoseTest`、`SingularitySweep`）；
+- 原始结果：`results/modelica_validation_cmg/raw/*.msr`；
+- 导出数据：`results/modelica_validation_cmg/data/*.csv`；
+- 对比图表：`results/modelica_validation_cmg/figures/`；
+- 误差汇总：`results/modelica_validation_cmg/tables/comparison_metrics.csv`。
+
+复现命令：
+
+```powershell
+python scripts/export_mwoks_cmg.py
+python scripts/compare_cmg_mwoks.py
+```
 
 ## MWORKS 横摇仿真
 

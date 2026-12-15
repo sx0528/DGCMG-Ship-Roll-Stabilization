@@ -1,0 +1,29 @@
+{
+  "flywheel_mass_kg": 22.8,
+  "flywheel_radius_m": 0.15,
+  "flywheel_thickness_m": 0.04,
+  "J_s_kg_m2": 0.2565,
+  "J_t_kg_m2": 0.13129,
+  "h_N_m_s": 750.0,
+  "Omega_rad_s": 2923.9766081871344,
+  "speed_rpm": 27921.919840683393,
+  "CAD_reference_speed_rpm": 3000.0,
+  "CAD_reference_h_N_m_s": 80.5818515645782,
+  "outer_inertia_diag_kg_m2": [
+    0.06,
+    0.12,
+    0.1
+  ],
+  "inner_inertia_diag_kg_m2": [
+    0.04,
+    0.05,
+    0.05
+  ],
+  "alpha_min_deg": -60.0,
+  "alpha_max_deg": 60.0,
+  "beta_min_deg": -90.0,
+  "beta_max_deg": 90.0,
+  "beta_soft_limit_deg": 85.0,
+  "alpha_dot_soft_limit_rad_s": null,
+  "beta_dot_soft_limit_rad_s": null
+}

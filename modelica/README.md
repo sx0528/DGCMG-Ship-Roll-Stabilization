@@ -1,11 +1,12 @@
-# MWORKS / Sysplorer 船舶横摇仿真模型
+# MWORKS / Sysplorer 船舶横摇与 CMG 仿真模型
 
-本目录提供与 Python 版一致的**线性单自由度船舶横摇模型**，适用于 MWORKS.Sysplorer 2026b。
+本目录提供与 Python 版一致的**线性单自由度船舶横摇模型**和**双框架 CMG 本体模型**，适用于 MWORKS.Sysplorer 2026b。
 
 ## 文件
 
 ```text
 modelica/ShipRoll.mo      完整的 Modelica 包（单文件，无 MSL 依赖）
+modelica/CMG.mo           双框架 CMG 本体 Modelica 包（单文件，无 MSL 依赖）
 modelica/README.md        本说明
 ```
 
@@ -125,5 +126,58 @@ parameter ShipRoll.Components.RollParameters p(
 
 - 本包只依赖 Modelica 内置类型，不依赖 Modelica Standard Library；`M_wave` 使用普通 `input Real` 因果连接器。
 - 目前 MWORKS 版提供**自由衰减**与**规则波**测试台；JONSWAP 不规则波仍由 Python 版 `simulation/simulation_runner.py --case irregular` 提供。`RollBody` 的 `M_wave` 是通用输入，后续可以接外部表格、信号源或自定义不规则波模块。
-- 当前为线性模型，不含大倾角恢复力非线性、横摇-垂荡耦合、甲板上浪和 DGCMG 控制力矩。
+- 当前船体模型为线性模型，不含大倾角恢复力非线性、横摇-垂荡耦合、甲板上浪；CMG 与船体横摇的耦合将在下一阶段完成。
 - 由于本机没有可用的无头 Modelica 编译器，模型需要在 Sysplorer GUI 中做一次“检查模型/仿真”确认；若加载时报错，把报错信息发给我即可修正。
+
+## 双框架 CMG 本体模型
+
+`modelica/CMG.mo` 与本项目 Python 版 `models/dgcmg.py` 使用同一坐标约定和参数：
+
+- 外框 α 绕机体系 z 轴，横摇控制通道为 α；
+- 内框 β 绕外框 x 轴，β=±90° 为力矩映射奇异位形；
+- 飞轮自转轴沿内框 y 轴，采用方案 A：`h = 750 N·m·s`；
+- `tau_red` 为转子主导简化模型，`tau_full` 含框架惯量。
+
+包结构：
+
+```text
+CMG
+├── Components
+│   ├── Parameters        飞轮/框架参数与限位
+│   └── CMGBody           运动学、角动量、反作用力矩、奇异值
+└── Tests
+    ├── ManeuverTest      α: 0→45°→0，β: 0→30°→0，8 s
+    ├── ZeroPoseTest      α=β=0、零角速度静态检查，1 s
+    └── SingularitySweep  α=0，β: 0→90°，10 s
+```
+
+### 运行步骤
+
+1. 在 Sysplorer 中打开 `modelica/CMG.mo`，点击“检查”：
+   - 已确认：**0 个错误、0 个警告**，175 个变量、175 个方程。
+2. 展开 `CMG → Tests`，双击测试台，点击“仿真”：
+   - `ManeuverTest`：StopTime=8 s，Interval=0.005 s；
+   - `ZeroPoseTest`：StopTime=1 s，Interval=0.01 s；
+   - `SingularitySweep`：StopTime=10 s，Interval=0.01 s。
+3. 每次仿真结束后立即复制
+   `C:\Users\lzxn\Documents\MWORKS\Simulation\<模型名>\Result.msr`
+   到 `results/modelica_validation_cmg/raw/<模型名>_Result.msr`（下一次仿真会覆盖同名目录）。
+4. 在项目根目录运行：
+
+```powershell
+python scripts/export_mwoks_cmg.py
+python scripts/compare_cmg_mwoks.py
+```
+
+`export_mwoks_cmg.py` 会导出 `data/ManeuverTest.csv`、`ZeroPoseTest.csv`、`SingularitySweep.csv`；`compare_cmg_mwoks.py` 会生成 6 张对比图和误差汇总表。
+
+### 预期结果
+
+| 测试台 | 与 Python 的关键校验 |
+|---|---|
+| `ManeuverTest` | `τ_red`、`τ_full`、`H`、`H_red`、奇异值、`roll_authority` 的最大相对误差 ≤ 3e-12 |
+| `ZeroPoseTest` | `τ_map = [[750,0],[0,0],[0,-750]]`，`H = [0,750,0]`，零力矩 |
+| `SingularitySweep` | β=90° 时 `σ=[750,0]`、`rank=1`；其余结果与 Python 一致 |
+
+详细结果见 [`../results/modelica_validation_cmg/README.md`](../results/modelica_validation_cmg/README.md)，
+建模与互校说明见 [`../docs/cmg_model/MWORKS建模验证.md`](../docs/cmg_model/MWORKS建模验证.md)。

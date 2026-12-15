@@ -1,0 +1,6 @@
+﻿check,max_abs_error,unit
+torque_map_columns_vs_reduced_torque,0.0,N·m·s
+singular_values_analytic,2.2737367544323206e-13,N·m·s
+full_reaction_torque_finite_difference,1.6400630897805968e-07,N·m
+reduced_reaction_torque_finite_difference,6.11225488000855e-08,N·m
+rotation_matrix_orthogonality,2.220446049250313e-16,1

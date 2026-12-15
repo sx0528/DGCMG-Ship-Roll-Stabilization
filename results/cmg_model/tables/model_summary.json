@@ -1,0 +1,83 @@
+{
+  "parameters": {
+    "flywheel_mass_kg": 22.8,
+    "flywheel_radius_m": 0.15,
+    "flywheel_thickness_m": 0.04,
+    "J_s_kg_m2": 0.2565,
+    "J_t_kg_m2": 0.13129,
+    "h_N_m_s": 750.0,
+    "Omega_rad_s": 2923.9766081871344,
+    "speed_rpm": 27921.919840683393,
+    "CAD_reference_speed_rpm": 3000.0,
+    "CAD_reference_h_N_m_s": 80.5818515645782,
+    "outer_inertia_diag_kg_m2": [
+      0.06,
+      0.12,
+      0.1
+    ],
+    "inner_inertia_diag_kg_m2": [
+      0.04,
+      0.05,
+      0.05
+    ],
+    "alpha_min_deg": -60.0,
+    "alpha_max_deg": 60.0,
+    "beta_min_deg": -90.0,
+    "beta_max_deg": 90.0,
+    "beta_soft_limit_deg": 85.0,
+    "alpha_dot_soft_limit_rad_s": null,
+    "beta_dot_soft_limit_rad_s": null
+  },
+  "derived": {
+    "J_s_kg_m2": 0.2565,
+    "J_t_kg_m2": 0.13129,
+    "J_rim_kg_m2": 0.513,
+    "h_rim_at_cad_rpm_N_m_s": 161.1637031291564,
+    "omega_spin_rad_s": 2923.9766081871344,
+    "speed_rpm": 27921.919840683393,
+    "speed_ratio_vs_cad": 9.307306613561131,
+    "singular_values_at_beta0": [
+      750.0,
+      750.0
+    ],
+    "singular_values_at_beta90": [
+      750.0,
+      4.5924254968025744e-14
+    ],
+    "rank_at_beta90": 1,
+    "roll_authority_at_zero_pose_N_m_s": 750.0,
+    "torque_map_zero_pose": [
+      [
+        750.0,
+        -0.0
+      ],
+      [
+        -0.0,
+        -0.0
+      ],
+      [
+        -0.0,
+        -750.0
+      ]
+    ]
+  },
+  "validation_errors": {
+    "torque_map_column_max_abs_err_N_m_s": 0.0,
+    "singular_value_analytic_max_abs_err_N_m_s": 2.2737367544323206e-13,
+    "full_reaction_torque_fd_max_abs_err_N_m": 1.6400630897805968e-07,
+    "reduced_reaction_torque_fd_max_abs_err_N_m": 6.11225488000855e-08,
+    "rotation_orthogonality_max_abs_err": 2.220446049250313e-16
+  },
+  "maneuver": {
+    "duration_s": 8.0,
+    "alpha_max_deg": 45.0,
+    "beta_max_deg": 29.999999999999996,
+    "max_abs_alpha_dot_rad_s": 0.30842513753404244,
+    "max_abs_beta_dot_rad_s": 0.20561675835602827,
+    "max_tau_red_norm_N_m": 271.77957556747947,
+    "max_tau_full_norm_N_m": 271.78220010881813,
+    "max_tau_diff_norm_N_m": 0.08167852792064978,
+    "max_abs_tau_diff_component_N_m": 0.07572132455614547,
+    "max_spin_momentum_norm_N_m_s": 750.0000000000001
+  }
+}

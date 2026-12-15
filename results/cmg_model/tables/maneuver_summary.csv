@@ -1,0 +1,11 @@
+﻿metric,value,unit
+duration,8.0,s
+alpha_max,45.0,deg
+beta_max,29.999999999999996,deg
+max_abs_alpha_dot,0.30842513753404244,rad/s
+max_abs_beta_dot,0.20561675835602827,rad/s
+max_tau_red_norm,271.77957556747947,N·m
+max_tau_full_norm,271.78220010881813,N·m
+max_tau_diff_norm,0.08167852792064978,N·m
+max_abs_tau_diff_component,0.07572132455614547,N·m
+max_spin_momentum_norm,750.0000000000001,N·m·s

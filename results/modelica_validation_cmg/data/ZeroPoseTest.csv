@@ -1,0 +1,2 @@
+time,body.H[1],body.H[2],body.H[3],body.H_red[1],body.H_red[2],body.H_red[3],body.tau_red[1],body.tau_red[2],body.tau_red[3],body.tau_full[1],body.tau_full[2],body.tau_full[3],"body.tau_map[1,1]","body.tau_map[1,2]","body.tau_map[2,1]","body.tau_map[2,2]","body.tau_map[3,1]","body.tau_map[3,2]",body.singular_values[1],body.singular_values[2],body.roll_authority
+0,0,750,0,0,750,0,0,0,0,0,0,0,750,0,0,0,0,-750,750,750,750

@@ -1,0 +1,7 @@
+{
+  "torque_map_column_max_abs_err_N_m_s": 0.0,
+  "singular_value_analytic_max_abs_err_N_m_s": 2.2737367544323206e-13,
+  "full_reaction_torque_fd_max_abs_err_N_m": 1.6400630897805968e-07,
+  "reduced_reaction_torque_fd_max_abs_err_N_m": 6.11225488000855e-08,
+  "rotation_orthogonality_max_abs_err": 2.220446049250313e-16
+}
