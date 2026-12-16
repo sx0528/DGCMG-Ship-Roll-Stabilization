@@ -7,6 +7,7 @@
 ```text
 modelica/ShipRoll.mo      完整的 Modelica 包（单文件，无 MSL 依赖）
 modelica/CMG.mo           双框架 CMG 本体 Modelica 包（单文件，无 MSL 依赖）
+modelica/CoupledShipCMG.mo 船体横摇—CMG 耦合测试台（依赖 ShipRoll、CMG）
 modelica/README.md        本说明
 ```
 
@@ -181,3 +182,31 @@ python scripts/compare_cmg_mwoks.py
 
 详细结果见 [`../results/modelica_validation_cmg/README.md`](../results/modelica_validation_cmg/README.md)，
 建模与互校说明见 [`../docs/cmg_model/MWORKS建模验证.md`](../docs/cmg_model/MWORKS建模验证.md)。
+
+## 系统耦合模型（阶段 2）
+
+`modelica/CoupledShipCMG.mo` 包含 4 个测试台，均使用与 Python 相同的四状态方程
+`I_eff * der(omega) + B_roll*omega + C_roll*phi = M_wave + tau_cmg` 和同一套
+外框位置伺服 PD 控制器：
+
+| 测试台 | 工况 | StopTime |
+|---|---|---|
+| `FullScaleRegularWave` | 1200 t，H=2 m，T=8 s | 120 s |
+| `ScaledRegularWave` | `m=1200 kg` 等效缩比，H=2 m，T=8 s | 120 s |
+| `FullScaleFreeDecay` | 1200 t，初始横摇 5° | 60 s |
+| `ScaledFreeDecay` | `m=1200 kg` 等效缩比，初始横摇 5° | 60 s |
+
+加载顺序：先打开 `ShipRoll.mo`、`CMG.mo`，再打开 `CoupledShipCMG.mo`。
+模型检查已确认：**0 个错误、0 个警告，181 个变量/181 个方程**。
+每个测试台运行后立即复制 `Result.msr` 到
+`results/modelica_validation_coupled/raw/<模型名>_Result.msr`；Sysplorer 可能只保留最近两个结果目录。
+
+导出与对比：
+
+```powershell
+python -m scripts.compare_coupled_mwoks
+```
+
+结果见 [`../results/modelica_validation_coupled/README.md`](../results/modelica_validation_coupled/README.md)。
+注意：MWORKS 版使用 `CMGBody.tau_red[1]`，与 Python 的转子主导四状态模型同阶；
+α/τ 的最大瞬时差集中在速率限幅切换处，φ 在四个算例中均吻合到 `1e-5 rad` 量级。

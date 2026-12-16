@@ -159,7 +159,7 @@ python -m unittest discover -s tests -v
 
 - 目前为线性单自由度模型，未包含大倾角恢复力非线性、甲板上浪、参数激励和横摇-垂荡耦合。
 - 波浪力矩采用等效波倾角模型，`r` 为经验修正系数，后续可替换为 Froude-Krylov + 绕射/辐射水动力系数。
-- 尚未接入 DGCMG 控制力矩，后续在 `controllers/` 与 `simulation/` 中增加闭环模块。
+- 第一版尚未接入 DGCMG 控制力矩；系统耦合阶段见下文「船体横摇—CMG 系统耦合」。
 
 ## 双框架 CMG 本体模型（Python 基准，阶段 1）
 
@@ -228,6 +228,42 @@ python scripts/compare_cmg_mwoks.py
 在 Sysplorer 2026b 中打开 `modelica/ShipRoll.mo`，展开 `ShipRoll → Tests` 即可运行。详细变量、预期结果和参数修改方式见 [`modelica/README.md`](modelica/README.md)。
 
 当前 MWORKS 版提供自由衰减和规则波；JONSWAP 不规则波仍由 Python 版 `--case irregular` 提供，`RollBody` 的 `M_wave` 输入可直接接后续不规则波模块。
+
+## 船体横摇—双框架 CMG 系统耦合（阶段 2 完成）
+
+四状态耦合模型（`[φ, p, α, β]`）、控制器和联合仿真程序已交付：
+
+```text
+controllers/gimbal_pd.py           外框位置伺服 + 内框回零 + 速率/角度限幅
+models/coupled_system.py           耦合 RHS、CMG 横摇力矩、能量项、缩比参数等
+simulation/coupled_runner.py       8 个算例、CSV/JSON/300 dpi 图
+visualization/coupled_response.py  报告/PPT 图表
+tests/test_coupled_system.py       9 项耦合/符号/能量/限幅测试
+results/coupled_ship_cmg/          结果图、数据、数据字典、README
+docs/coupled_system_model.md       方程推导、符号/能量验证、结果与局限
+modelica/CoupledShipCMG.mo         MWORKS 同工况互校测试台（4 个）
+results/modelica_validation_coupled/  MWORKS 原始 .msr、CSV、对比图与误差
+```
+
+运行：
+
+```powershell
+python -m unittest discover -s tests -v
+python simulation/coupled_runner.py
+```
+
+核心结果（默认单台 `h = 750 N·m·s`，规则波 `H = 2 m, T = 8 s`，120 s，后 40% 为后段）：
+
+| 尺度 | CMG | 全时段最大 φ | 后段最大 φ | 说明 |
+|---|---|---:|---:|---|
+| 全尺寸 1200 t | 关 | 4.106° | 2.605° | 基准 |
+| 全尺寸 1200 t | PD | 4.101° | 2.602° | 单台权限不足，仅约 0.1% 削减 |
+| 1:1000 等效缩比 1.2 t | 关 | 4.106° | 2.605° | 基准 |
+| 1:1000 等效缩比 1.2 t | PD | 1.128° | 0.805° | 后段削减约 69% |
+
+全尺寸 1200 t 单台 CMG 权限不足是量级问题：规则波横摇力矩约 `5.55×10⁵ N·m`，CMG 限幅后最大约 `1500 N·m`。后续需选择增大 `h`、多台阵列或缩比实验台；不能用调增益掩盖。缩比算例是保持 `T_n` 不变的等效惯量缩放，不是几何相似船模。
+
+详细结果、图注、数据字典见 [`results/coupled_ship_cmg/README.md`](results/coupled_ship_cmg/README.md)；MWORKS 互校见 [`results/modelica_validation_coupled/README.md`](results/modelica_validation_coupled/README.md)。
 
 ## Blender 三维动态演示
 
