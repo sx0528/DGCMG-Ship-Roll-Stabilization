@@ -1,0 +1,52 @@
+{
+  "tag": "healthy_ftt",
+  "fault": {
+    "kind": "none",
+    "start_time": 30.0,
+    "severity": 1.0
+  },
+  "use_ftt": true,
+  "detected": {
+    "outer_stuck": false,
+    "inner_stuck": false,
+    "flywheel_degraded": false,
+    "roll_sensor_frozen": false
+  },
+  "detection_time": {
+    "primary": null,
+    "outer_stuck": null,
+    "inner_stuck": null,
+    "flywheel_degraded": null,
+    "roll_sensor_frozen": null
+  },
+  "summary": {
+    "scenario": "none:pid:ftt=1",
+    "max_abs_phi_deg": 3.615489988775304,
+    "tail_max_abs_phi_deg": 2.7131303872914856,
+    "rms_phi_deg": 1.7264067837021304,
+    "tail_rms_phi_deg": 1.6303187518037503,
+    "post_fault_rms_phi_deg": 1.6908141634078968,
+    "max_abs_alpha_deg": 60.3115659004674,
+    "max_abs_beta_deg": 5.6224110771885965,
+    "max_abs_tau_cmg_nm": 95.49999999985081,
+    "torque_saturated_fraction": 0.9986667777685193,
+    "rate_limited_fraction": 0.9986667777685193,
+    "angle_limited_fraction": 0.5787851012415632,
+    "detected_outer_stuck": false,
+    "detected_inner_stuck": false,
+    "detected_flywheel": false,
+    "detected_roll_sensor": false,
+    "detection_time_s": NaN,
+    "h_est_final": 79.2,
+    "energy_balance_residual_J": 0.9320834123980593,
+    "tag": "healthy_ftt"
+  },
+  "mode_names": {
+    "0": "NORMAL",
+    "1": "DEGRADED",
+    "2": "INNER_ALIGN",
+    "3": "INNER_ROLL",
+    "4": "SENSOR_BYPASS",
+    "5": "SAFE_HOLD"
+  }
+}

@@ -389,6 +389,23 @@ python -m pytest tests/test_electrical.py -q
 安全提醒：230V AC 与 48V/100A 属危险电压/大电流；装配、接地、漏保、急停和
 STO 验证须由专业人员按当地规范完成。原理图为方案级，不是可直接投板的网表。
 
+## 故障诊断、容错运行与最终验证（阶段 5）
+
+基于台架 1.2 t 等效船 + 单台 `h=79.2 N·m·s` CMG，新增外框卡滞、横摇角传感器冻结、飞轮角动量下降 45% 与内框卡滞（启动自检）四类故障，以及“诊断—确认—重构”的容错逻辑。
+
+```powershell
+python -m simulation.fault_tolerant_runner
+python -m pytest tests/test_fault_tolerant.py -q
+python -m scripts.compare_fault_mwoks
+```
+
+- Python 诊断/重构、性能对比与图表：`results/fault_tolerant/`；
+- MWORKS 故障模型与互校：`modelica/CMGFaultTolerant.mo`、`results/modelica_validation_fault/`；
+- 设计说明：`docs/fault_tolerant_control.md`；
+- 最终验证报告：`docs/final_verification_report.md`（同目录有 DOCX）。
+
+关键界限：单台 CMG 的外框卡滞降级收益约 2.4% RMS；传感器冻结约 1.8%；飞轮 h 下降 45% 只能保持可控，不能宣称性能恢复。全尺寸 1200 t 实船单台 CMG 权限不足，已由耦合实验量化，不再把台架收益外推到实船。
+
 ## License
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。

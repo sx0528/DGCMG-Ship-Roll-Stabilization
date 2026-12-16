@@ -1,0 +1,52 @@
+{
+  "tag": "flywheel_degraded_ftt",
+  "fault": {
+    "kind": "flywheel_degraded",
+    "start_time": 6.0,
+    "severity": 0.55
+  },
+  "use_ftt": true,
+  "detected": {
+    "outer_stuck": false,
+    "inner_stuck": false,
+    "flywheel_degraded": true,
+    "roll_sensor_frozen": false
+  },
+  "detection_time": {
+    "primary": 8.355,
+    "outer_stuck": null,
+    "inner_stuck": null,
+    "flywheel_degraded": 8.355,
+    "roll_sensor_frozen": null
+  },
+  "summary": {
+    "scenario": "flywheel_degraded:pid:ftt=1",
+    "max_abs_phi_deg": 3.7610941730462724,
+    "tail_max_abs_phi_deg": 2.9070756842956422,
+    "rms_phi_deg": 1.789645845101508,
+    "tail_rms_phi_deg": 1.692705215233514,
+    "post_fault_rms_phi_deg": 1.8599581575330022,
+    "max_abs_alpha_deg": 60.33144981168321,
+    "max_abs_beta_deg": 5.6224110771885965,
+    "max_abs_tau_cmg_nm": 95.49999709800987,
+    "torque_saturated_fraction": 0.9987501041579868,
+    "rate_limited_fraction": 0.9987501041579868,
+    "angle_limited_fraction": 0.5782018165152903,
+    "detected_outer_stuck": false,
+    "detected_inner_stuck": false,
+    "detected_flywheel": true,
+    "detected_roll_sensor": false,
+    "detection_time_s": 8.355,
+    "h_est_final": 43.56,
+    "energy_balance_residual_J": 0.9782840343574755,
+    "tag": "flywheel_degraded_ftt"
+  },
+  "mode_names": {
+    "0": "NORMAL",
+    "1": "DEGRADED",
+    "2": "INNER_ALIGN",
+    "3": "INNER_ROLL",
+    "4": "SENSOR_BYPASS",
+    "5": "SAFE_HOLD"
+  }
+}

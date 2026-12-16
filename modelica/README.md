@@ -255,3 +255,23 @@ python -m scripts.compare_control_mwoks
 8 个测试台与 Python 的最大误差见
 [`../results/modelica_validation_control/README.md`](../results/modelica_validation_control/README.md)；
 算法说明见 [`../docs/basic_control.md`](../docs/basic_control.md)。
+
+## 故障诊断与容错模型（阶段 4）
+
+`modelica/CMGFaultTolerant.mo` 是台架 1.2 t 等效船 + `h=79.2 N·m·s` 单台 CMG 的故障/容错验证台，共 8 个 60 s 模型：
+
+- `Healthy`；
+- `OuterStuckBase` / `OuterStuckFTT`；
+- `SensorFrozenBase` / `SensorFrozenFTT`；
+- `FlywheelDegradedBase` / `FlywheelDegradedFTT`；
+- `InnerStuckFTT`。
+
+加载顺序：`ShipRoll.mo` → `CMG.mo` → `CMGFaultTolerant.mo`。模型检查已确认 **0 个错误、0 个警告，200 个变量/200 个方程**。Sysplorer 中需把每个模型的仿真终止时间设为 `60 s`、步数设为 `3000`（0.02 s 输出）；运行后立即把 `Result.msr` 复制到 `results/modelica_validation_fault/raw/<模型名>_Result.msr`。
+
+对比命令：
+
+```powershell
+python -m scripts.compare_fault_mwoks
+```
+
+说明：MWORKS 侧使用连续时间事件驱动实现，故障重构时刻与 Python 的确认时刻一致（8.355 s / 6.35 s）；MWORKS 的 φ 轨迹与 Python 最大偏差 0.25°–0.76°，但框架角/力矩在限幅切换处不逐点一致。**诊断阈值、检测延迟与 FTT 收益以 Python 试验为主，MWORKS 用于故障物理、闭环稳定性和重构后响应的互校**。详细结果见 [`../docs/fault_tolerant_control.md`](../docs/fault_tolerant_control.md) 与 [`../results/modelica_validation_fault/README.md`](../results/modelica_validation_fault/README.md)。
