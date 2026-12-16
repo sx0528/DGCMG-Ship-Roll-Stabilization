@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="594.0mm" height="420.0mm" viewBox="0 0 594.0 420.0">
+<rect x="0" y="0" width="594.0" height="420.0" fill="#ffffff"/>
+<rect x="8.00" y="8.00" width="578.00" height="404.00" rx="0.0" fill="none" stroke="#111" stroke-width="0.7"/>
+<rect x="11.00" y="11.00" width="572.00" height="398.00" rx="0.0" fill="none" stroke="#111" stroke-width="0.35"/>
+<line x1="106.33" y1="412.00" x2="106.33" y2="409.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="101.33" y="410.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">1</text>
+<line x1="201.67" y1="412.00" x2="201.67" y2="409.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="196.67" y="410.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">2</text>
+<line x1="297.00" y1="412.00" x2="297.00" y2="409.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="292.00" y="410.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">3</text>
+<line x1="392.33" y1="412.00" x2="392.33" y2="409.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="387.33" y="410.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">4</text>
+<line x1="487.67" y1="412.00" x2="487.67" y2="409.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="482.67" y="410.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#666" text-anchor="middle" font-weight="normal" dominant-baseline="middle">5</text>
+<text x="9.80" y="420.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle"></text>
+<text x="9.80" y="420.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle"></text>
+<text x="9.80" y="420.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle"></text>
+<text x="9.80" y="420.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle"></text>
+<line x1="8.00" y1="8.00" x2="586.00" y2="8.00" stroke="#111" stroke-width="0.5" stroke-linecap="round"/>
+<rect x="356.00" y="359.00" width="227.00" height="50.00" rx="0.0" fill="#fff" stroke="#111" stroke-width="0.5"/>
+<line x1="356.00" y1="371.00" x2="583.00" y2="371.00" stroke="#111" stroke-width="0.35" stroke-linecap="round"/>
+<line x1="356.00" y1="395.00" x2="583.00" y2="395.00" stroke="#111" stroke-width="0.35" stroke-linecap="round"/>
+<line x1="484.00" y1="409.00" x2="484.00" y2="371.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<line x1="536.00" y1="409.00" x2="536.00" y2="359.00" stroke="#111" stroke-width="0.25" stroke-linecap="round"/>
+<text x="359.00" y="365.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="3.5" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="middle">双框架 CMG 船舶减摇装置 · 电控系统</text>
+<text x="359.00" y="376.50" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="3.0" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="middle">图名  电机驱动与反馈接线图</text>
+<text x="359.00" y="402.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.8" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">图号  CMG-EL-04</text>
+<text x="359.00" y="391.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.6" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">版本  A</text>
+<text x="359.00" y="383.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.6" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">图幅  A2</text>
+<text x="487.00" y="391.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">设计  ________</text>
+<text x="487.00" y="383.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">校核  ________</text>
+<text x="539.00" y="391.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">日期  2026-12-17</text>
+<text x="539.00" y="383.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">第 6 张 / 共 6 张</text>
+<text x="14.00" y="17.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="middle">注：本图为方案级电气原理图，不包含 PCB 布局布线；器件引脚/封装以选型手册和 EDA 复核为准。</text>
+<text x="18.00" y="24.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="4.8" fill="#111" text-anchor="start" font-weight="bold" dominant-baseline="middle">双框架 CMG 船舶减摇装置 电控系统</text>
+<text x="18.00" y="31.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="3.0" fill="#444" text-anchor="start" font-weight="normal" dominant-baseline="middle">三台伺服驱动、制动电阻、STO、CAN 菊花链、编码器/IMU 反馈</text>
+<text x="576.00" y="24.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="3.2" fill="#444" text-anchor="end" font-weight="normal" dominant-baseline="middle">电气原理图 · 方案级</text>
+<rect x="18.00" y="46.00" width="132.00" height="40.00" rx="2.0" fill="#f8fbff" stroke="#2f5597" stroke-width="0.55"/>
+<rect x="18.00" y="46.00" width="132.00" height="9.50" rx="1.4" fill="#2f5597" stroke="#2f5597" stroke-width="0.2"/>
+<text x="84.00" y="50.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.6" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">主控板 U1</text>
+<text x="21.20" y="59.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">FDCAN1 → DRV1/2/3（1 Mbit/s）</text>
+<text x="21.20" y="62.95" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">FDCAN2 → 上位机/记录</text>
+<text x="21.20" y="66.21" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">24V 安全状态反馈</text>
+<rect x="380.00" y="46.00" width="195.00" height="44.00" rx="2.0" fill="#f3fbf4" stroke="#1f6f3f" stroke-width="0.55"/>
+<rect x="380.00" y="46.00" width="195.00" height="9.50" rx="1.4" fill="#1f6f3f" stroke="#1f6f3f" stroke-width="0.2"/>
+<text x="477.50" y="50.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">编码器/IMU</text>
+<text x="383.20" y="59.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">ENC1 α 外框 ／ ENC2 β 内框</text>
+<text x="383.20" y="62.95" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">ENC3 f 飞轮 ／ ENC4 φ 平台</text>
+<text x="383.20" y="66.21" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.1" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">IMU1 6 轴（1 kHz）</text>
+<rect x="120.00" y="116.00" width="112.00" height="44.00" rx="2.0" fill="#eef4fb" stroke="#2f5597" stroke-width="0.55"/>
+<rect x="120.00" y="116.00" width="112.00" height="9.50" rx="1.4" fill="#2f5597" stroke="#2f5597" stroke-width="0.2"/>
+<text x="176.00" y="120.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">DRV1 飞轮 50A</text>
+<text x="123.20" y="129.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">48V DC 输入</text>
+<text x="123.20" y="132.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">CAN 口 / STO1-2</text>
+<text x="123.20" y="135.90" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">电机编码器反馈</text>
+<rect x="270.00" y="116.00" width="116.00" height="44.00" rx="2.0" fill="#f3fbf4" stroke="#2f6f3f" stroke-width="0.55"/>
+<rect x="270.00" y="116.00" width="116.00" height="9.50" rx="1.4" fill="#2f6f3f" stroke="#2f6f3f" stroke-width="0.2"/>
+<text x="328.00" y="120.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.4" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">M1 飞轮 2.0 kW</text>
+<text x="273.20" y="129.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">3×U/V/W + PE</text>
+<text x="273.20" y="132.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">抱闸（可选）</text>
+<rect x="420.00" y="116.00" width="80.00" height="44.00" rx="2.0" fill="#fff" stroke="#777" stroke-width="0.55"/>
+<rect x="420.00" y="116.00" width="80.00" height="9.50" rx="1.4" fill="#777" stroke="#777" stroke-width="0.2"/>
+<text x="460.00" y="120.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.3" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">R9 2Ω/1500W</text>
+<text x="423.20" y="129.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">跨接 P+/PB</text>
+<text x="423.20" y="132.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">安装散热</text>
+<line x1="232.00" y1="132.00" x2="270.00" y2="132.00" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="132.00" x2="267.80" y2="132.10" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="132.00" x2="267.80" y2="131.90" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<text x="340.00" y="112.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#1f6f3f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ENC3 f</text>
+<text x="425.00" y="148.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#555" text-anchor="start" font-weight="normal" dominant-baseline="middle">接驱动器 P+/PB</text>
+<rect x="120.00" y="180.00" width="112.00" height="44.00" rx="2.0" fill="#eef4fb" stroke="#2f5597" stroke-width="0.55"/>
+<rect x="120.00" y="180.00" width="112.00" height="9.50" rx="1.4" fill="#2f5597" stroke="#2f5597" stroke-width="0.2"/>
+<text x="176.00" y="184.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">DRV2 外框 25A</text>
+<text x="123.20" y="193.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">48V DC 输入</text>
+<text x="123.20" y="196.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">CAN 口 / STO1-2</text>
+<text x="123.20" y="199.90" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">电机编码器反馈</text>
+<rect x="270.00" y="180.00" width="116.00" height="44.00" rx="2.0" fill="#f3fbf4" stroke="#2f6f3f" stroke-width="0.55"/>
+<rect x="270.00" y="180.00" width="116.00" height="9.50" rx="1.4" fill="#2f6f3f" stroke="#2f6f3f" stroke-width="0.2"/>
+<text x="328.00" y="184.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.4" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">M2 外框 750W + 50:1</text>
+<text x="273.20" y="193.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">3×U/V/W + PE</text>
+<text x="273.20" y="196.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">抱闸（可选）</text>
+<rect x="420.00" y="180.00" width="80.00" height="44.00" rx="2.0" fill="#fff" stroke="#777" stroke-width="0.55"/>
+<rect x="420.00" y="180.00" width="80.00" height="9.50" rx="1.4" fill="#777" stroke="#777" stroke-width="0.2"/>
+<text x="460.00" y="184.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.3" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">R10 10Ω/300W</text>
+<text x="423.20" y="193.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">跨接 P+/PB</text>
+<text x="423.20" y="196.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">安装散热</text>
+<line x1="232.00" y1="196.00" x2="270.00" y2="196.00" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="196.00" x2="267.80" y2="196.10" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="196.00" x2="267.80" y2="195.90" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<text x="340.00" y="176.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#1f6f3f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ENC1 α</text>
+<text x="425.00" y="212.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#555" text-anchor="start" font-weight="normal" dominant-baseline="middle">接驱动器 P+/PB</text>
+<rect x="120.00" y="244.00" width="112.00" height="44.00" rx="2.0" fill="#eef4fb" stroke="#2f5597" stroke-width="0.55"/>
+<rect x="120.00" y="244.00" width="112.00" height="9.50" rx="1.4" fill="#2f5597" stroke="#2f5597" stroke-width="0.2"/>
+<text x="176.00" y="248.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.5" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">DRV3 内框 15A</text>
+<text x="123.20" y="257.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">48V DC 输入</text>
+<text x="123.20" y="260.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">CAN 口 / STO1-2</text>
+<text x="123.20" y="263.90" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">电机编码器反馈</text>
+<rect x="270.00" y="244.00" width="116.00" height="44.00" rx="2.0" fill="#f3fbf4" stroke="#2f6f3f" stroke-width="0.55"/>
+<rect x="270.00" y="244.00" width="116.00" height="9.50" rx="1.4" fill="#2f6f3f" stroke="#2f6f3f" stroke-width="0.2"/>
+<text x="328.00" y="248.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.4" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">M3 内框 400W + 50:1</text>
+<text x="273.20" y="257.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">3×U/V/W + PE</text>
+<text x="273.20" y="260.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">抱闸（可选）</text>
+<rect x="420.00" y="244.00" width="80.00" height="44.00" rx="2.0" fill="#fff" stroke="#777" stroke-width="0.55"/>
+<rect x="420.00" y="244.00" width="80.00" height="9.50" rx="1.4" fill="#777" stroke="#777" stroke-width="0.2"/>
+<text x="460.00" y="248.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.3" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">R11 20Ω/150W</text>
+<text x="423.20" y="257.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">跨接 P+/PB</text>
+<text x="423.20" y="260.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">安装散热</text>
+<line x1="232.00" y1="260.00" x2="270.00" y2="260.00" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="260.00" x2="267.80" y2="260.10" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<line x1="270.00" y1="260.00" x2="267.80" y2="259.90" stroke="#2f5597" stroke-width="0.5" stroke-linecap="round"/>
+<text x="340.00" y="240.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#1f6f3f" text-anchor="middle" font-weight="normal" dominant-baseline="middle">ENC2 β</text>
+<text x="425.00" y="276.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#555" text-anchor="start" font-weight="normal" dominant-baseline="middle">接驱动器 P+/PB</text>
+<polyline points="105.00,90.00 105.00,270.00" fill="none" stroke="#1f6f3f" stroke-width="0.55" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="105.00,124.00 120.00,124.00" fill="none" stroke="#1f6f3f" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="124.00" r="1.00" fill="#1f6f3f" stroke="#1f6f3f" stroke-width="0.15"/>
+<polyline points="105.00,188.00 120.00,188.00" fill="none" stroke="#1f6f3f" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="188.00" r="1.00" fill="#1f6f3f" stroke="#1f6f3f" stroke-width="0.15"/>
+<polyline points="105.00,252.00 120.00,252.00" fill="none" stroke="#1f6f3f" stroke-width="0.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="105.00" cy="252.00" r="1.00" fill="#1f6f3f" stroke="#1f6f3f" stroke-width="0.15"/>
+<text x="120.00" y="98.00" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.2" fill="#1f6f3f" text-anchor="start" font-weight="normal" dominant-baseline="middle">CANopen 1 Mbit/s 菊花链；首端/末端 120Ω</text>
+<rect x="18.00" y="312.00" width="272.00" height="38.00" rx="2.0" fill="#fff3df" stroke="#e07b00" stroke-width="0.55"/>
+<rect x="18.00" y="312.00" width="272.00" height="9.50" rx="1.4" fill="#e07b00" stroke="#e07b00" stroke-width="0.2"/>
+<text x="154.00" y="316.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.4" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">STO 安全回路</text>
+<text x="21.20" y="325.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">K3 双通道输出 → DRV1/2/3 的 STO1/STO2 端子（硬线，24V）</text>
+<text x="21.20" y="328.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">STO 释放前禁止使能；急停/开门后立即断开 STO 并断开 K1</text>
+<rect x="320.00" y="312.00" width="255.00" height="38.00" rx="2.0" fill="#fff" stroke="#777" stroke-width="0.55"/>
+<rect x="320.00" y="312.00" width="255.00" height="9.50" rx="1.4" fill="#777" stroke="#777" stroke-width="0.2"/>
+<text x="447.50" y="316.75" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.4" fill="#ffffff" text-anchor="middle" font-weight="bold" dominant-baseline="middle">接线与调试</text>
+<text x="323.20" y="325.70" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">先接 PE/屏蔽，再接 24V 逻辑，最后上 48V；用 CAN 扫描确认 3 个节点后使能。</text>
+<text x="323.20" y="328.80" font-family="Microsoft YaHei, SimSun, sans-serif" font-size="2.0" fill="#111111" text-anchor="start" font-weight="normal" dominant-baseline="middle">飞轮运行前装防护罩；制动电阻接线前断电并等待母线电容放电。</text>
+</svg>

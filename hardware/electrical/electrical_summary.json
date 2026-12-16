@@ -1,0 +1,134 @@
+{
+  "bus": {
+    "nominal_V": 48.0,
+    "psu_V": 48.0,
+    "psu_A": 100.0,
+    "psu_W": 4800.0,
+    "ac_input_V": 230.0,
+    "psu_pf": 0.95,
+    "psu_eff": 0.94
+  },
+  "motors": [
+    {
+      "name": "飞轮主轴",
+      "rated_W": 2000.0,
+      "efficiency": 0.92,
+      "drive_A": 50.0,
+      "fuse_A": 63.0,
+      "wire_mm2": 16.0,
+      "connector": "XT60",
+      "input_W": 2173.913043478261,
+      "current_A": 45.28985507246377,
+      "drive_margin": 1.1039999999999999,
+      "fuse_margin": 1.3910399999999998
+    },
+    {
+      "name": "外框摇架",
+      "rated_W": 750.0,
+      "efficiency": 0.92,
+      "drive_A": 25.0,
+      "fuse_A": 32.0,
+      "wire_mm2": 6.0,
+      "connector": "XT30",
+      "input_W": 815.2173913043478,
+      "current_A": 16.98369565217391,
+      "drive_margin": 1.4720000000000002,
+      "fuse_margin": 1.8841600000000003
+    },
+    {
+      "name": "内框摇架",
+      "rated_W": 400.0,
+      "efficiency": 0.9,
+      "drive_A": 15.0,
+      "fuse_A": 20.0,
+      "wire_mm2": 4.0,
+      "connector": "XT30",
+      "input_W": 444.44444444444446,
+      "current_A": 9.25925925925926,
+      "drive_margin": 1.6199999999999999,
+      "fuse_margin": 2.16
+    }
+  ],
+  "aux_loads": [
+    [
+      "主控板 24V 输入",
+      24.0
+    ],
+    [
+      "安全继电器",
+      6.0
+    ],
+    [
+      "主接触器线圈",
+      15.0
+    ],
+    [
+      "预充继电器",
+      2.0
+    ],
+    [
+      "散热风扇 2×",
+      14.4
+    ],
+    [
+      "编码器/IMU/传感器",
+      5.0
+    ],
+    [
+      "预留 15%",
+      9.96
+    ]
+  ],
+  "aux_W": 76.4,
+  "aux_current_24V_A": 3.18,
+  "aux_input_48V_W": 83.0,
+  "motor_input_W": 3433.6,
+  "total_48V_W": 3516.6,
+  "total_48V_A": 73.3,
+  "brakes": [
+    {
+      "name": "飞轮主轴",
+      "ohm": 2.0,
+      "rated_W": 1500.0,
+      "peak_W": 1152.0,
+      "peak_current_A": 24.0
+    },
+    {
+      "name": "外框摇架",
+      "ohm": 10.0,
+      "rated_W": 300.0,
+      "peak_W": 230.4,
+      "peak_current_A": 4.8
+    },
+    {
+      "name": "内框摇架",
+      "ohm": 20.0,
+      "rated_W": 150.0,
+      "peak_W": 115.2,
+      "peak_current_A": 2.4
+    }
+  ],
+  "checks": {
+    "psu_utilization_pct": 73.3,
+    "psu_margin_ratio": 1.36,
+    "total_48V_current_A": 73.3,
+    "psu_available_A": 100.0,
+    "ac_max_input_current_A": 23.4,
+    "ac_actual_input_current_A": 17.1,
+    "precharge_tau_s": 0.75,
+    "precharge_3tau_s": 2.26,
+    "precharge_peak_A": 1.02,
+    "precharge_resistor_peak_W": 49.0,
+    "precharge_energy_J": 18.4,
+    "precharge_time_s": 4.0,
+    "encoder_resolution_deg": 0.02197,
+    "encoder_resolution_rad": 0.000383,
+    "flywheel_counts_per_s": 819200,
+    "speed_quantization_rad_s_at_1ms": 0.383,
+    "speed_quantization_rad_s_at_10ms": 0.038,
+    "speed_quantization_rad_s_at_20ms": 0.019,
+    "main_fuse_A": 125.0,
+    "main_contactor_A": 150.0,
+    "main_bus_wire_mm2": 25.0
+  }
+}

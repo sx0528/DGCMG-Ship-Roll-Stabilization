@@ -360,6 +360,35 @@ python -m scripts.build_mech_cad
 "D:\Blender\blender.exe" --background --factory-startup --python hardware\3d\build_cmg_demo.py -- --glb
 ```
 
+## 电控系统（阶段 5 完成）
+
+按研究方案第 20—21 周完成主控板、三路电机驱动、编码器、IMU、电源与保护方案。
+按用户要求只交方案级原理图，不做 PCB 布局布线。完整说明见
+[`docs/electrical_system.md`](docs/electrical_system.md)，交付包见
+[`hardware/electrical/README.md`](hardware/electrical/README.md)。
+
+| 项目 | 方案 |
+|---|---|
+| 主电源 | 48V/100A/4.8kW；负载 3517W/73.3A，利用率 73% |
+| 驱动 | 飞轮 50A/2.0kW；外框 25A/750W+50:1；内框 15A/400W+50:1 |
+| 主控 | STM32H743VIT6；2×FDCAN（TCAN334）、SPI1×4 编码器、SPI2 IMU、SWD/UART |
+| 反馈 | 4×AS5047P（14 位，0.000383rad/计数）；ICM-42688-P 6 轴 IMU（1kHz） |
+| 安全 | 双通道急停→K3 安全继电器→STO；K1 主接触器；K2+47Ω 预充 |
+| 24V 辅助 | 48→24V/300W 隔离电源，供主控/风扇/继电器/K3 |
+| 图纸 | 6 张 A2 方案级原理图（SVG/PNG/PDF）：系统架构、主控板三图、电源保护、驱动接线 |
+| 清单 | 67 行电气 BOM、功率/保护/IO/线缆表 |
+
+复现：
+
+```powershell
+python -m scripts.electrical_design
+python -m scripts.electrical_schematics
+python -m pytest tests/test_electrical.py -q
+```
+
+安全提醒：230V AC 与 48V/100A 属危险电压/大电流；装配、接地、漏保、急停和
+STO 验证须由专业人员按当地规范完成。原理图为方案级，不是可直接投板的网表。
+
 ## License
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。

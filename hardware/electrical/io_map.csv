@@ -1,0 +1,16 @@
+﻿功能,MCU 外设/引脚功能,连接器,方向,说明
+驱动器 CAN-FD,FDCAN1_TX/RX,J2,双向,DRV1/2/3，1 Mbit/s CANopen，120Ω 终端
+上位机/扩展 CAN-FD,FDCAN2_TX/RX,J3,双向,实验监控/数据记录，1 Mbit/s
+外框 α 编码器,SPI1_SCK/MISO/MOSI + CS1,J4,输入,AS5047P，14 位，10 kHz 采样
+内框 β 编码器,SPI1_SCK/MISO/MOSI + CS2,J5,输入,AS5047P，14 位，10 kHz 采样
+飞轮 f 编码器,SPI1_SCK/MISO/MOSI + CS3,J6,输入,独立监测；电机编码器由驱动器读取
+平台 φ 编码器,SPI1_SCK/MISO/MOSI + CS4,J7,输入,横摇绝对角，供标定/冗余
+IMU,SPI2_SCK/MISO/MOSI + CS + EXTI,J8,输入,ICM-42688-P，1 kHz，中断同步
+急停/门开关监测,光耦输入 DI1–DI3,J9,输入,24V 安全回路状态，仅监测
+接触器/STO 反馈,光耦输入 DI4–DI5,J9,输入,主接触器辅助触点/STO 反馈
+预充/接触器/STO 驱动,DO1–DO3 → ULN2003,J10,输出,24V 继电器线圈；安全回路硬线优先
+48V 母线电压,ADC1_IN0（100k/4.7k 分压）,J1,输入,0–60V 映射到 0–3.3V
+24V 辅助电压,ADC1_IN1（100k/10k 分压）,J1,输入,0–30V 映射
+机箱/驱动器温度,ADC1_IN2–IN5（NTC）,J10/TB,输入,10k NTC，B3950
+SWD 调试,SWDIO/SWCLK/NRST,J11,双向,下载/调试
+串口日志,USART1_TX/RX,J12,双向,115200–921600 bit/s
