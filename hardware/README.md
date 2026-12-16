@@ -7,7 +7,7 @@
 cad/   机械装配图 + 飞轮/外框/内框/主轴零件图（DWG/DXF/SVG/PDF/PNG）
 bom/   CMG_BOM_v1.xlsx / CMG_BOM_v1.csv
 mech/  计算汇总 JSON、选型表、BOM 速查表
-3d/    Blender .blend、.glb 与三张渲染图
+3d/    Blender .blend、.glb、三张渲染图与 8 s 动画；早期 180 mm 深外框演示移至 archive/early_blender_demo/
 electrical/  电控方案：功率预算、BOM、IO 表、6 张 A2 原理图（SVG/PNG/PDF）
 ```
 

@@ -18,9 +18,9 @@ results/modelica_validation_shiproll/
 
 原始数据与原始窗口截图仍在原位置：
 
-- Sysplorer CSV：`results/data/FreeDecayTest.csv`、`RegularWaveTest.csv`、`RegularWaveResonantTest.csv`
+- Sysplorer CSV：`archive/legacy_ship_roll/results_data/FreeDecayTest.csv`、`RegularWaveTest.csv`、`RegularWaveResonantTest.csv`
 - Python 基线 CSV：`results/ship_roll_baseline/data/`
-- Sysplorer 原始窗口截图：`results/figures/mwoks_*.png`
+- Sysplorer 原始窗口截图：`archive/legacy_ship_roll/results_figures/mwoks_*.png`
 
 ## 验收结果
 

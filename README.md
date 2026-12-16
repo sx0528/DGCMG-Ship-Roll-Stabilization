@@ -8,45 +8,52 @@
 
 ```text
 DGCMG-Ship-Roll-Stabilization/
-├── docs/                 研究方案、理论推导、数学模型、实验计划、图表与报告
-│   ├── figures/
-│   └── reports/
-├── models/               船体、飞轮、框架、DGCMG 及耦合系统模型
-├── controllers/          PID、LQR、MPC、奇异 avoidance 控制器
-├── simulation/           波浪激励、仿真运行器、参数配置
-├── visualization/        响应曲线、框架运动、性能分析；blender/ 为 3D 演示
-├── modelica/             MWORKS Sysplorer 2026b Modelica 模型
-│   ├── ShipRoll.mo       线性单自由度横摇模型包
-│   └── README.md         模型结构与 Sysplorer 运行说明
-├── matlab/               MATLAB R2026b / Simulink 模型与分析
-│   ├── controllers/
-│   ├── models/
-│   └── analysis/
-├── experiments/          基线、闭环、实验台实验记录
-│   ├── baseline/
-│   ├── controlled/
-│   └── hardware/
-├── data/                 原始与处理后的数据
-│   ├── raw/
-│   └── processed/
-├── results/              仿真结果与图表
-│   ├── figures/
-│   ├── tables/
-│   ├── ship_roll_baseline/  第一版 Python 仿真的报告/PPT 整理版
-│   └── cmg_model/          双框架 CMG 本体 Python 验证与图表
-├── hardware/             硬件设计
-│   ├── cad/              AutoCAD 二维装配图与零件图
-│   ├── pcb/              KiCad / 电子设计
-│   ├── bom/
-│   └── firmware/         Keil MDK-ARM / RT-Thread Studio
-├── scripts/              文档转换、绘图等脚本
-└── tests/                测试
+├── docs/                         文档入口（详细文件说明见 docs/project_file_index.md）
+│   ├── simulation_experiment_report.md/.docx  全项目仿真分析报告（按大赛模板）
+│   ├── final_verification_report.md/.docx      最终验证报告
+│   ├── innovation_study.md/.docx               创新研究专题报告
+│   ├── basic_control.md / coupled_system_model.md / electrical_system.md /
+│   │   fault_tolerant_control.md / mechanical_design.md  阶段设计与结果说明
+│   ├── cmg_model/                              CMG 建模过程与 MWORKS 互校说明
+│   ├── reference/                              用户提供的原始研究方案
+│   ├── templates/                              大赛报告模板
+│   └── figures/                                仅保留被 WPS 占用的方案副本（见归档说明）
+├── models/                       船体、飞轮、框架、DGCMG 及耦合系统模型
+├── controllers/                  PID、LQR、MPC、奇异规避与力矩分配控制器
+├── simulation/                   波浪激励、仿真运行器、控制/故障/创新算法
+├── visualization/                响应曲线、框架运动、性能分析绘图
+├── modelica/                     MWORKS Sysplorer 2026b Modelica 包
+├── results/                      当前有效的分阶段结果（数据/表/图/README）
+│   ├── ship_roll_baseline/       横摇基准（含 raw_run 原始输出与整理版）
+│   ├── cmg_model/                CMG 本体 Python 验证
+│   ├── coupled_ship_cmg/         船-CMG 耦合
+│   ├── coupled_control/          基础控制 PID/LQR
+│   ├── fault_tolerant/           故障诊断与容错
+│   ├── innovation_study/         创新参数与 MPC 研究
+│   ├── modelica_validation_*/    各阶段 MWORKS 互校
+│   ├── electrical_system/ / mechanical_design/  电气/机械计算图
+│   └── simulation_analysis/      全项目汇总图与实验矩阵
+├── hardware/                     硬件设计交付
+│   ├── cad/                      AutoCAD 二维装配图与零件图（DWG/DXF/PDF/PNG/SVG）
+│   ├── bom/                      机械 BOM（CSV/XLSX）
+│   ├── mech/                     机械计算、选型与设计汇总
+│   ├── electrical/               电控 BOM、IO、功率、保护、接线与 6 张原理图
+│   ├── 3d/                       当前 Blender 三维模型、渲染图与视频
+│   └── README.md                 硬件交付总入口
+├── scripts/                      复现实验、CAD/Blender/图表/对比脚本
+├── tests/                        自动化测试（pytest/unittest）
+└── archive/                      已被替代但保留溯源的历史资产
+    ├── legacy_cad/               旧版 180 mm 深外框装配图与三视图
+    ├── legacy_ship_roll/         旧横摇脚本的 processed/results 原始输出
+    └── early_blender_demo/       旧版 Blender 演示场景与 MP4
 ```
+
+顶层详细索引见 [`docs/project_file_index.md`](docs/project_file_index.md)；历史资产为何保留见 [`archive/README.md`](archive/README.md)。
 
 ## 说明
 
 - 项目按研究进度逐步补充模型、代码、数据和文档。
-- `modelica/`、`matlab/`、`hardware/cad/` 等子目录用于区分不同工具链的产出。
+- `modelica/`、`hardware/cad/`、`hardware/electrical/` 等子目录用于区分不同工具链的产出；MATLAB/Simulink 未纳入当前实现。
 
 ## 船舶横摇仿真（第一版）
 
@@ -119,9 +126,9 @@ python -m simulation.simulation_runner --help
 每次运行生成：
 
 ```text
-data/processed/roll_response_<case>.csv       时间、横摇角、角速度、波面升高、波浪力矩
-results/figures/roll_response_<case>.png      横摇响应曲线
-results/tables/roll_summary_<case>.json       参数、波浪工况与统计结果
+results/ship_roll_baseline/raw_run/roll_response_<case>.csv       时间、横摇角、角速度、波面升高、波浪力矩
+results/ship_roll_baseline/raw_run/figures/roll_response_<case>.png  横摇响应曲线
+results/ship_roll_baseline/raw_run/tables/roll_summary_<case>.json   参数、波浪工况与统计结果
 ```
 
 曲线包含三栏（自由衰减为单栏）：横摇角、波面升高、波浪力矩。
@@ -153,7 +160,7 @@ results/tables/roll_summary_<case>.json       参数、波浪工况与统计结�
 python -m unittest discover -s tests -v
 ```
 
-包含 4 项横摇基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。加上 CMG 本体 10 项、系统耦合 9 项、基础控制器 11 项，当前 `tests/` 共 34 项。
+包含 4 项横摇基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。加上 CMG 本体、系统耦合、基础控制器、故障容错、创新与电气检查，当前 `tests/` 共 51 项。
 
 ### 局限
 
@@ -317,14 +324,14 @@ MWORKS 8 个测试台全部通过 0 错误检查并完成仿真；与 Python 的
 > 机械设计已把外框改为 320 mm 深、内框改为 350×190×230，新的台架三维模型见
 > `hardware/3d/`，图纸与 BOM 见 `hardware/cad/`、`hardware/bom/`。
 
-双框架 CMG 装配体的 Blender 场景、GLB、8 s 动画和 1600×900 渲染图已生成在 [`visualization/blender/`](visualization/blender/)：
+旧版 180 mm 深外框演示（已被当前机械方案替代）保留在 [`archive/early_blender_demo/`](archive/early_blender_demo/)：
 
 - `CMG_dual_frame_demo.blend`：可编辑场景（外框绕 Z 偏航 ±35°、内框绕 X 滚转 ±15°、飞轮绕 Y 自转）；
 - `renders/CMG_dual_frame_demo.mp4`：1280×720、24 fps、8 s 演示；
 - `renders/CMG_pose_*.png`：三张报告/PPT 用静态渲染；
 - `build_cmg_demo.py`：用 Blender 5.3 一键重建；
 
-详细尺寸、层级和重建命令见 [`visualization/blender/README.md`](visualization/blender/README.md)。
+详细尺寸、层级和重建命令见 [`archive/early_blender_demo/README.md`](archive/early_blender_demo/README.md)。
 
 ## 机械结构设计（阶段 4 完成）
 
@@ -437,7 +444,7 @@ python -m scripts.simulation_analysis
 python -m pytest -q
 ```
 
-口径提醒：台架 h≈79.2 N·m·s 与 1:1000 控制缩比船的 h=750 N·m·s 不混用；全尺寸 1200 t 单台 CMG 权限不足是量级结论；故障工况的 MWORKS 峰值偏差来自事件时刻/开关差异，报告中已单独披露。`experiments/`、`matlab/`、`hardware/pcb/`、`hardware/firmware/` 当前为预留空目录，不计入已完成交付。
+口径提醒：台架 h≈79.2 N·m·s 与 1:1000 控制缩比船的 h=750 N·m·s 不混用；全尺寸 1200 t 单台 CMG 权限不足是量级结论；故障工况的 MWORKS 峰值偏差来自事件时刻/开关差异，报告中已单独披露。`experiments/`、`matlab/`、`hardware/pcb/`、`hardware/firmware/` 当前不在项目中，如后续开展相应工作再新建，不计入本次交付。
 
 ## License
 

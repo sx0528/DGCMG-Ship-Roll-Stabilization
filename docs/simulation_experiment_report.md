@@ -239,7 +239,7 @@ PID 以横摇角 φ、角速度 φ̇ 和积分项生成期望横摇力矩，带�
 - **机械交付**：`hardware/cad/` 5 张图纸（DWG/DXF/SVG/PDF/PNG）、`hardware/bom/CMG_BOM_v1.xlsx` 21 项 BOM、`hardware/3d/` Blender/GLB/渲染图、强度与选型计算。
 - **电气交付**：`hardware/electrical/` 6 张 A2 方案级原理图、67 行 BOM、功率/保护/IO/线缆表。
 - **报告体系**：分阶段文档 + 本全项目仿真分析报告 + 最终验证报告 + 创新研究/机械/电气/控制专题文档；本报告 DOCX 含 10 张关键附图。
-- **三维演示**：`hardware/3d/CMG_dual_frame_demo.blend`、`.glb` 与 3 张 1600×900 渲染图；早期 `visualization/blender/` 动画保留作展示，但尺寸已被当前机械方案替代。
+- **三维演示**：`hardware/3d/CMG_dual_frame_demo.blend`、`.glb` 与 3 张 1600×900 渲染图；早期 `archive/early_blender_demo/` 动画保留作展示，但尺寸已被当前机械方案替代。
 
 # 仿真分析
 
@@ -453,4 +453,4 @@ python -m pytest -q
 | `docs/` | 分阶段说明、创新/机械/电气/故障/控制/耦合文档与报告 |
 | `tests/` | 51 项 Python 自动化测试 |
 | `experiments/`、`matlab/`、`hardware/pcb/`、`hardware/firmware/` | 当前为空/预留目录，无已交付数据，不计入完成项 |
-| `visualization/blender/` | 早期 Blender 演示资产；当前机械三维以 `hardware/3d/` 为准 |
+| `archive/early_blender_demo/` | 早期 Blender 演示资产；当前机械三维以 `hardware/3d/` 为准 |

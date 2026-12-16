@@ -1,12 +1,12 @@
 # 双框架 CMG 三维动态演示（Blender）
 
-本目录是双框架控制力矩陀螺（DGCMG）的 Blender 3D 演示，供报告插图、PPT 和组会展示使用。
-建模依据为 `docs/figures/CMG_双框架装配图_A1.dwg` 与 A1 装配图尺寸（单位换算为 m）。
+本目录是早期版双框架控制力矩陀螺（DGCMG）的 Blender 3D 演示（180 mm 深外框），已由 `hardware/3d/` 的当前机械方案替代，保留作历史动画与展示参考。
+建模依据为 `archive/legacy_cad/CMG_双框架装配图_A1.dwg` 与 A1 装配图尺寸（单位换算为 m）。
 
 ## 交付文件
 
 ```text
-visualization/blender/
+archive/early_blender_demo/
 ├── CMG_dual_frame_demo.blend       可编辑 Blender 场景（含 8 s 动画）
 ├── CMG_dual_frame_demo.glb         带骨骼/节点动画的 GLB，可导入 PPT/网页/其他 3D 查看器
 ├── build_cmg_demo.py               一键重建脚本

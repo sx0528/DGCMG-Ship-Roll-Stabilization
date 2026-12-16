@@ -1,6 +1,6 @@
 """Compare the MWORKS/Sysplorer ShipRoll outputs with the Python baseline.
 
-Reads the three Sysplorer CSV exports from ``results/data`` and the matching
+Reads the three Sysplorer CSV exports from ``archive/legacy_ship_roll/results_data`` and the matching
 Python baseline CSVs from ``results/ship_roll_baseline/data``, then writes
 report-ready comparison figures and a validation summary table to
 ``results/modelica_validation_shiproll``.
@@ -175,7 +175,7 @@ def main() -> None:
     summary_rows: list[dict[str, object]] = []
 
     for case in CASES:
-        mw_path = PROJECT_ROOT / "results" / "data" / case["mwoks"]
+        mw_path = PROJECT_ROOT / "archive" / "legacy_ship_roll" / "results_data" / case["mwoks"]
         py_path = (
             PROJECT_ROOT / "results" / "ship_roll_baseline" / "data" / case["python"]
         )
@@ -241,7 +241,7 @@ def main() -> None:
             {
                 "case_id": case["id"],
                 "case_name": case["name"],
-                "mwoks_csv": f"results/data/{case['mwoks']}",
+                "mwoks_csv": f"archive/legacy_ship_roll/results_data/{case['mwoks']}",
                 "python_csv": f"results/ship_roll_baseline/data/{case['python']}",
                 "t_end_s": case["t_end"],
                 "dt_s": round(t[1] - t[0], 6),

@@ -216,9 +216,10 @@ def main(argv: list[str] | None = None) -> int:
         wave_moment = np.zeros_like(t)
 
     case_key = args.case.replace("-", "_")
-    data_dir = PROJECT_ROOT / "data" / "processed"
-    figure_dir = PROJECT_ROOT / "results" / "figures"
-    table_dir = PROJECT_ROOT / "results" / "tables"
+    raw_dir = PROJECT_ROOT / "results" / "ship_roll_baseline" / "raw_run"
+    data_dir = raw_dir
+    figure_dir = raw_dir / "figures"
+    table_dir = raw_dir / "tables"
     for directory in (data_dir, figure_dir, table_dir):
         directory.mkdir(parents=True, exist_ok=True)
 

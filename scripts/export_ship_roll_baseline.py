@@ -243,8 +243,9 @@ def _write_readme(rows: list[dict], path: Path) -> None:
         "python scripts/export_ship_roll_baseline.py",
         "```",
         "",
-        "导出的 CSV/JSON 与原始 `data/processed/`、`results/figures/`、"
-        "`results/tables/` 内容一致，仅做了统一编号和重命名。",
+        "导出的 CSV/JSON 与原始 `archive/legacy_ship_roll/processed/`、"
+        "`archive/legacy_ship_roll/results_figures/`、"
+        "`archive/legacy_ship_roll/results_tables/` 内容一致，仅做了统一编号和重命名。",
     ]
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
@@ -269,9 +270,10 @@ def main() -> int:
 
     rows: list[dict] = []
     for case in CASES:
-        summary_src = PROJECT_ROOT / "results" / "tables" / case["summary"]
-        csv_src = PROJECT_ROOT / "data" / "processed" / case["csv"]
-        figure_src = PROJECT_ROOT / "results" / "figures" / case["figure"]
+        raw_dir = PROJECT_ROOT / "results" / "ship_roll_baseline" / "raw_run"
+        summary_src = raw_dir / "tables" / case["summary"]
+        csv_src = raw_dir / case["csv"]
+        figure_src = raw_dir / "figures" / case["figure"]
         for src in (summary_src, csv_src, figure_src):
             if not src.exists():
                 raise FileNotFoundError(f"缺少源文件：{src}（请先加 --run 重跑仿真）")

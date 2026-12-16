@@ -73,4 +73,4 @@ python scripts/export_ship_roll_baseline.py --run
 python scripts/export_ship_roll_baseline.py
 ```
 
-导出的 CSV/JSON 与原始 `data/processed/`、`results/figures/`、`results/tables/` 内容一致，仅做了统一编号和重命名。
+原始运行输出写入 `results/ship_roll_baseline/raw_run/`；本目录整理版与 `archive/legacy_ship_roll/` 中的早期输出内容一致，仅做了统一编号和重命名。
