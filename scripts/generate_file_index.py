@@ -108,6 +108,7 @@ FILE_DESC = {
     "results/modelica_validation_shiproll/tables/mwoks_vs_python_summary.csv": "初版横摇 MWORKS vs Python 互校汇总 CSV（3 个标准工况的最大绝对误差与相对误差）。",
     "README.md": "项目总入口：目录、阶段结果、运行命令与报告索引。",
     "docs/project_file_index.md": "本文件：逐目录、逐文件说明全项目结构与用途（由 scripts/generate_file_index.py 生成）。",
+    "docs/project_file_index.docx": "项目文件索引 Word 版：按 Markdown 索引排版的目录表、文件表和用途说明（由 scripts/generate_file_index_docx.py 生成）。",
     "docs/basic_control.md": "阶段 3 控制设计说明：PID/LQR/MPC、力矩分配、约束、能量与 MWORKS 互校。",
     "docs/coupled_system_model.md": "阶段 2 船-CMG 耦合方程、符号/能量验证、结果与局限。",
     "docs/electrical_system.md": "阶段 5 电控方案：主控、驱动、电源、安全、BOM 与原理图。",
@@ -221,6 +222,7 @@ FILE_DESC = {
     "scripts/run_cmg_validation.py": "CMG 本体验证：数据、汇总、5 张图与 README。",
     "scripts/simulation_analysis.py": "汇总全项目关键数字、实验矩阵与 3 张分析图。",
     "scripts/generate_file_index.py": "扫描全项目并生成本索引文档（自动列出所有目录和文件）。",
+    "scripts/generate_file_index_docx.py": "把 docs/project_file_index.md 转换为带重复表头、页码和标题层级的 Word 版索引。",
 }
 
 CAD_NAMES = {

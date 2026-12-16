@@ -48,7 +48,7 @@ DGCMG-Ship-Roll-Stabilization/
     └── early_blender_demo/       旧版 Blender 演示场景与 MP4
 ```
 
-顶层详细索引见 [`docs/project_file_index.md`](docs/project_file_index.md)；历史资产为何保留见 [`archive/README.md`](archive/README.md)。
+顶层详细索引见 [`docs/project_file_index.md`](docs/project_file_index.md)（Word 版：[`docs/project_file_index.docx`](docs/project_file_index.docx)）；历史资产为何保留见 [`archive/README.md`](archive/README.md)。
 
 ## 说明
 

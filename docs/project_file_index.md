@@ -1,6 +1,6 @@
 # 项目文件索引（逐目录/逐文件说明）
 
-> 本文由 `scripts/generate_file_index.py` 自动生成，记录当前仓库中 **411 个文件、82 个目录** 的位置与用途。
+> 本文由 `scripts/generate_file_index.py` 自动生成，记录当前仓库中 **414 个文件、82 个目录** 的位置与用途。
 > 目录整理日期：2026-12-17；报告/图表/数据口径见 `README.md` 和 `results/*/README.md`。
 
 ## 0. 使用说明
@@ -135,9 +135,11 @@
 | `docs/innovation_study.docx` | 2.28 MB | 阶段 7 创新研究专题报告 Word 版。 |
 | `docs/innovation_study.md` | 12.7 KB | 阶段 7 创新研究专题报告 Markdown（频率、飞轮、初始角、奇异性、MPC）。 |
 | `docs/mechanical_design.md` | 10.2 KB | 阶段 4 机械设计：飞轮、双框架、轴承、电机、BOM、图纸与强度/质量口径。 |
-| `docs/project_file_index.md` | 82.0 KB | 本文件：逐目录、逐文件说明全项目结构与用途（由 scripts/generate_file_index.py 生成）。 |
+| `docs/project_file_index.docx` | 67.7 KB | 项目文件索引 Word 版：按 Markdown 索引排版的目录表、文件表和用途说明（由 scripts/generate_file_index_docx.py 生成）。 |
+| `docs/project_file_index.md` | 82.3 KB | 本文件：逐目录、逐文件说明全项目结构与用途（由 scripts/generate_file_index.py 生成）。 |
 | `docs/simulation_experiment_report.docx` | 3.21 MB | 全项目仿真分析报告 Word 版（252 段、11 表、10 图、带标题层级）。 |
 | `docs/simulation_experiment_report.md` | 29.7 KB | 全项目仿真分析报告 Markdown（按大赛模板，含 10 张附图源）。 |
+| `docs/~$mulation_experiment_report.docx` | 0.2 KB | 项目文档：~$mulation_experiment_report.docx。 |
 
 #### `docs/cmg_model/`
 
@@ -970,7 +972,8 @@ CMG-ME-001 机械装配图与零件图（A1/A3；DWG/DXF/PDF/PNG/SVG）。
 | `scripts/electrical_schematics.py` | 37.4 KB | 生成 6 张 A2 方案级原理图（SVG/PNG/PDF）。 |
 | `scripts/export_mwoks_cmg.py` | 4.4 KB | 把 CMG 的 Sysplorer .msr 解析为 CSV 并复制 raw。 |
 | `scripts/export_ship_roll_baseline.py` | 13.9 KB | 运行/整理横摇 4 工况到 results/ship_roll_baseline。 |
-| `scripts/generate_file_index.py` | 43.1 KB | 扫描全项目并生成本索引文档（自动列出所有目录和文件）。 |
+| `scripts/generate_file_index.py` | 43.5 KB | 扫描全项目并生成本索引文档（自动列出所有目录和文件）。 |
+| `scripts/generate_file_index_docx.py` | 9.3 KB | 把 docs/project_file_index.md 转换为带重复表头、页码和标题层级的 Word 版索引。 |
 | `scripts/innovation_study.py` | 20.0 KB | 频率/飞轮/初始角/奇异网格/控制器对比与 MPC 研究主脚本。 |
 | `scripts/mechanical_design.py` | 17.2 KB | 机械计算、BOM 与 3 张设计图。 |
 | `scripts/run_cmg_validation.py` | 28.4 KB | CMG 本体验证：数据、汇总、5 张图与 README。 |
@@ -1102,4 +1105,4 @@ Python 绘图模块（横摇、耦合、控制响应）。
 
 ---
 
-*自动生成：411 个文件，82 个目录。*
+*自动生成：414 个文件，82 个目录。*
