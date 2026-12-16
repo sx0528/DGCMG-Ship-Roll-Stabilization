@@ -313,6 +313,10 @@ MWORKS 8 个测试台全部通过 0 错误检查并完成仿真；与 Python 的
 
 ## Blender 三维动态演示
 
+> 说明：下面“Blender 三维动态演示”是上一版 180 mm 深外框的演示模型；本阶段
+> 机械设计已把外框改为 320 mm 深、内框改为 350×190×230，新的台架三维模型见
+> `hardware/3d/`，图纸与 BOM 见 `hardware/cad/`、`hardware/bom/`。
+
 双框架 CMG 装配体的 Blender 场景、GLB、8 s 动画和 1600×900 渲染图已生成在 [`visualization/blender/`](visualization/blender/)：
 
 - `CMG_dual_frame_demo.blend`：可编辑场景（外框绕 Z 偏航 ±35°、内框绕 X 滚转 ±15°、飞轮绕 Y 自转）；
@@ -321,6 +325,40 @@ MWORKS 8 个测试台全部通过 0 错误检查并完成仿真；与 Python 的
 - `build_cmg_demo.py`：用 Blender 5.3 一键重建；
 
 详细尺寸、层级和重建命令见 [`visualization/blender/README.md`](visualization/blender/README.md)。
+
+## 机械结构设计（阶段 4 完成）
+
+按研究方案第 17—19 周完成飞轮、双框架、轴承支撑、电机选型、三维模型、
+机械图纸和 BOM。完整说明见 [`docs/mechanical_design.md`](docs/mechanical_design.md)，
+交付包入口见 [`hardware/README.md`](hardware/README.md)。
+
+台架方案（与全尺寸控制目标分开）：
+
+| 项目 | 数值 |
+|---|---|
+| 飞轮 | φ300×40 实心盘 + φ80/φ40×80 轮毂，40Cr，3000 r/min |
+| 角动量 | `J=0.2521 kg·m²`，`h=79.2 N·m·s`（全尺寸控制目标为 750） |
+| 外框 | 440×320×348，板厚 20，6061-T6，25.85 kg |
+| 内框 | 350×190×230，板厚 20，6061-T6，7.40 kg |
+| 总质量 | 约 134.8 kg（含电机、防护罩、紧固件） |
+| 驱动 | 飞轮 2.0 kW 伺服；外框 750 W+50:1；内框 400 W+50:1 |
+| 图纸 | 装配图 A1 + 飞轮/外框/内框/主轴零件图 A3 |
+| BOM | 21 项，`hardware/bom/CMG_BOM_v1.xlsx` |
+
+关键修正：原 φ300×40 盘若做到 `h=750` 需要约 27,922 r/min，外缘线速度约
+438 m/s，不适合台架；本设计把台架额定转速定为 3000 r/min，并明确台架
+`h=79.2` 与全尺寸仿真 `h=750` 的差异。外框深度由 180 mm 增至 320 mm，
+保证内框 ±90° 回转不碰撞；内框侧板内面留出与 φ300 飞轮的 5 mm 侧向间隙，
+深度改为 190 mm 以留出径向间隙。硬件闭环前
+必须按 `h=79.2` 重算控制器/分配器，不能直接套用 ±1500 N·m 限幅。
+
+图纸和 BOM 复现：
+
+```powershell
+python -m scripts.mechanical_design
+python -m scripts.build_mech_cad
+"D:\Blender\blender.exe" --background --factory-startup --python hardware\3d\build_cmg_demo.py -- --glb
+```
 
 ## License
 

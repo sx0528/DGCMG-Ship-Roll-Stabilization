@@ -1,0 +1,1204 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1682" height="1188" viewBox="0 0 841 594">
+<rect x="0" y="0" width="841" height="594" fill="#ffffff"/>
+<g stroke-linecap="round" stroke-linejoin="round">
+<line x1="8.000" y1="586.000" x2="833.000" y2="586.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="833.000" y1="586.000" x2="833.000" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="833.000" y1="8.000" x2="8.000" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="8.000" y1="8.000" x2="8.000" y2="586.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="18.000" y1="576.000" x2="823.000" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="576.000" x2="823.000" y2="18.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="18.000" x2="18.000" y2="18.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="18.000" y1="18.000" x2="18.000" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="118.625" y1="586.000" x2="118.625" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="118.625" y1="18.000" x2="118.625" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="219.250" y1="586.000" x2="219.250" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="219.250" y1="18.000" x2="219.250" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="319.875" y1="586.000" x2="319.875" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="319.875" y1="18.000" x2="319.875" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="420.500" y1="586.000" x2="420.500" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="420.500" y1="18.000" x2="420.500" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="521.125" y1="586.000" x2="521.125" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="521.125" y1="18.000" x2="521.125" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="621.750" y1="586.000" x2="621.750" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="621.750" y1="18.000" x2="621.750" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="722.375" y1="586.000" x2="722.375" y2="576.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="722.375" y1="18.000" x2="722.375" y2="8.000" stroke="#000000" stroke-width="0.45"/>
+<line x1="8.000" y1="464.400" x2="18.000" y2="464.400" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="464.400" x2="833.000" y2="464.400" stroke="#000000" stroke-width="0.45"/>
+<line x1="8.000" y1="352.800" x2="18.000" y2="352.800" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="352.800" x2="833.000" y2="352.800" stroke="#000000" stroke-width="0.45"/>
+<line x1="8.000" y1="241.200" x2="18.000" y2="241.200" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="241.200" x2="833.000" y2="241.200" stroke="#000000" stroke-width="0.45"/>
+<line x1="8.000" y1="129.600" x2="18.000" y2="129.600" stroke="#000000" stroke-width="0.45"/>
+<line x1="823.000" y1="129.600" x2="833.000" y2="129.600" stroke="#000000" stroke-width="0.45"/>
+<line x1="633.000" y1="574.000" x2="821.000" y2="574.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="821.000" y1="574.000" x2="821.000" y2="532.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="821.000" y1="532.000" x2="633.000" y2="532.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="633.000" y1="532.000" x2="633.000" y2="574.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="633.000" y1="552.000" x2="821.000" y2="552.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="633.000" y1="542.000" x2="821.000" y2="542.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="665.000" y1="574.000" x2="665.000" y2="552.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="751.000" y1="574.000" x2="751.000" y2="552.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="783.000" y1="574.000" x2="783.000" y2="552.000" stroke="#000000" stroke-width="0.22"/>
+<text x="641.000" y="538.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="4.200" text-anchor="start" dominant-baseline="central" font-weight="bold">CMG-ME-001</text>
+<text x="669.000" y="547.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.780" text-anchor="start" dominant-baseline="central" font-weight="bold">双框架 CMG 船舶减摇装置 机械装配图</text>
+<text x="669.000" y="557.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">比例 1:2</text>
+<text x="754.000" y="557.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">质量 134.8 kg</text>
+<text x="787.000" y="557.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">版本 A</text>
+<text x="639.000" y="567.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">设计：________</text>
+<text x="703.000" y="567.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">审核：________</text>
+<text x="769.000" y="567.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">2026-12-17</text>
+<text x="639.000" y="541.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="start" dominant-baseline="central">双框架 CMG 船舶减摇装置</text>
+<text x="639.000" y="572.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="start" dominant-baseline="text-after-edge">共 5 张 第 1 张</text>
+<text x="24.000" y="12.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="start" dominant-baseline="central">单位：mm；未注公差按 GB/T 1804-m；未注圆角 R2</text>
+<text x="150.000" y="27.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="4.725" text-anchor="middle" dominant-baseline="central" font-weight="bold">主视图</text>
+<text x="188.000" y="27.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.625" text-anchor="middle" dominant-baseline="central">（外形）</text>
+<line x1="34.800" y1="244.000" x2="265.200" y2="244.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="265.200" y1="244.000" x2="265.200" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="265.200" y1="234.400" x2="34.800" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="34.800" y1="234.400" x2="34.800" y2="244.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="106.800" y1="234.400" x2="193.200" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="193.200" y1="234.400" x2="193.200" y2="224.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="193.200" y1="224.800" x2="106.800" y2="224.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="106.800" y1="224.800" x2="106.800" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="111.600" y1="224.800" x2="188.400" y2="224.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="188.400" y1="224.800" x2="188.400" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="188.400" y1="219.040" x2="111.600" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="111.600" y1="219.040" x2="111.600" y2="224.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="34.800" y1="234.400" x2="265.200" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="219.040" x2="54.000" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="219.040" x2="54.000" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="52.000" x2="44.400" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="52.000" x2="44.400" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="66.000" y1="191.200" x2="75.600" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="191.200" x2="75.600" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="80.800" x2="66.000" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="66.000" y1="80.800" x2="66.000" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="219.040" x2="246.000" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="219.040" x2="246.000" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="52.000" x2="255.600" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="52.000" x2="255.600" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="234.000" y1="191.200" x2="224.400" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="191.200" x2="224.400" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="80.800" x2="234.000" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="234.000" y1="80.800" x2="234.000" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="61.600" x2="246.000" y2="61.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="61.600" x2="246.000" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="52.000" x2="54.000" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="52.000" x2="54.000" y2="61.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="219.040" x2="246.000" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="219.040" x2="246.000" y2="209.440" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="209.440" x2="54.000" y2="209.440" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="209.440" x2="54.000" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="155.200" x2="224.400" y2="155.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="155.200" x2="224.400" y2="116.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="116.800" x2="75.600" y2="116.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="116.800" x2="75.600" y2="155.200" stroke="#000000" stroke-width="0.3"/>
+<circle cx="150.000" cy="136.000" r="72.000" fill="none" stroke="#000000" stroke-width="0.3"/>
+<circle cx="150.000" cy="136.000" r="38.400" fill="none" stroke="#000000" stroke-width="0.3"/>
+<circle cx="150.000" cy="136.000" r="19.200" fill="none" stroke="#000000" stroke-width="0.3"/>
+<circle cx="150.000" cy="136.000" r="9.600" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="73.200" y1="136.000" x2="226.800" y2="136.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="150.000" y1="212.800" x2="150.000" y2="59.200" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="68.400" y1="145.600" x2="54.000" y2="145.600" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="68.400" y1="126.400" x2="54.000" y2="126.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="231.600" y1="145.600" x2="246.000" y2="145.600" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="231.600" y1="126.400" x2="246.000" y2="126.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="54.000" y1="244.000" x2="54.000" y2="234.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="246.000" y1="244.000" x2="246.000" y2="234.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="34.800" y1="244.000" x2="34.800" y2="256.560" stroke="#000000" stroke-width="0.18"/>
+<line x1="265.200" y1="244.000" x2="265.200" y2="256.560" stroke="#000000" stroke-width="0.18"/>
+<line x1="34.800" y1="254.560" x2="265.200" y2="254.560" stroke="#000000" stroke-width="0.18"/>
+<polygon points="34.800,254.560 37.300,254.110 37.300,255.010" fill="#000000" stroke="none"/>
+<polygon points="265.200,254.560 262.700,255.010 262.700,254.110" fill="#000000" stroke="none"/>
+<text x="150.000" y="253.460" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="text-after-edge">480</text>
+<line x1="44.400" y1="52.000" x2="44.400" y2="32.720" stroke="#000000" stroke-width="0.18"/>
+<line x1="255.600" y1="52.000" x2="255.600" y2="32.720" stroke="#000000" stroke-width="0.18"/>
+<line x1="44.400" y1="34.720" x2="255.600" y2="34.720" stroke="#000000" stroke-width="0.18"/>
+<polygon points="44.400,34.720 46.900,34.270 46.900,35.170" fill="#000000" stroke="none"/>
+<polygon points="255.600,34.720 253.100,35.170 253.100,34.270" fill="#000000" stroke="none"/>
+<text x="150.000" y="33.620" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="text-after-edge">440</text>
+<line x1="34.800" y1="244.000" x2="16.640" y2="244.000" stroke="#000000" stroke-width="0.18"/>
+<line x1="34.800" y1="52.000" x2="16.640" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<line x1="14.640" y1="244.000" x2="14.640" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<polygon points="14.640,244.000 14.190,241.500 15.090,241.500" fill="#000000" stroke="none"/>
+<polygon points="14.640,52.000 15.090,54.500 14.190,54.500" fill="#000000" stroke="none"/>
+<text x="12.840" y="148.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="text-after-edge" transform="rotate(-90.000 12.840 148.000)">400</text>
+<line x1="265.200" y1="234.400" x2="280.480" y2="234.400" stroke="#000000" stroke-width="0.18"/>
+<line x1="265.200" y1="52.000" x2="280.480" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<line x1="282.480" y1="234.400" x2="282.480" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<polygon points="282.480,234.400 282.030,231.900 282.930,231.900" fill="#000000" stroke="none"/>
+<polygon points="282.480,52.000 282.930,54.500 282.030,54.500" fill="#000000" stroke="none"/>
+<text x="284.280" y="143.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="text-after-edge" transform="rotate(-90.000 284.280 143.200)">380</text>
+<line x1="66.000" y1="191.200" x2="66.000" y2="201.840" stroke="#000000" stroke-width="0.18"/>
+<line x1="234.000" y1="191.200" x2="234.000" y2="201.840" stroke="#000000" stroke-width="0.18"/>
+<line x1="66.000" y1="199.840" x2="234.000" y2="199.840" stroke="#000000" stroke-width="0.18"/>
+<polygon points="66.000,199.840 68.500,199.390 68.500,200.290" fill="#000000" stroke="none"/>
+<polygon points="234.000,199.840 231.500,200.290 231.500,199.390" fill="#000000" stroke="none"/>
+<text x="150.000" y="198.740" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge">350</text>
+<line x1="231.600" y1="191.200" x2="242.080" y2="191.200" stroke="#000000" stroke-width="0.18"/>
+<line x1="231.600" y1="80.800" x2="242.080" y2="80.800" stroke="#000000" stroke-width="0.18"/>
+<line x1="244.080" y1="191.200" x2="244.080" y2="80.800" stroke="#000000" stroke-width="0.18"/>
+<polygon points="244.080,191.200 243.630,188.700 244.530,188.700" fill="#000000" stroke="none"/>
+<polygon points="244.080,80.800 244.530,83.300 243.630,83.300" fill="#000000" stroke="none"/>
+<text x="245.880" y="136.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="middle" dominant-baseline="text-after-edge" transform="rotate(-90.000 245.880 136.000)">230</text>
+<text x="202.800" y="124.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.835" text-anchor="start" dominant-baseline="central">飞轮 φ300×40</text>
+<line x1="217.650" y1="124.000" x2="197.040" y2="138.400" stroke="#000000" stroke-width="0.18"/>
+<polygon points="197.040,138.400 198.614,136.812 199.073,137.468" fill="#000000" stroke="none"/>
+<text x="150.000" y="41.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">内框 350×190×230；外框 440×320×348</text>
+<circle cx="6.000" cy="229.600" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="6.000" y="229.600" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="10.445" y1="230.785" x2="42.000" y2="239.200" stroke="#000000" stroke-width="0.18"/>
+<polygon points="42.000,239.200 39.771,239.020 39.977,238.247" fill="#000000" stroke="none"/>
+<circle cx="294.000" cy="56.800" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="294.000" y="56.800" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="289.838" y1="58.759" x2="253.200" y2="76.000" stroke="#000000" stroke-width="0.18"/>
+<polygon points="253.200,76.000 255.020,74.701 255.361,75.425" fill="#000000" stroke="none"/>
+<circle cx="6.000" cy="100.000" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="6.000" y="100.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">5</text>
+<line x1="10.600" y1="100.000" x2="73.200" y2="100.000" stroke="#000000" stroke-width="0.18"/>
+<polygon points="73.200,100.000 71.000,100.400 71.000,99.600" fill="#000000" stroke="none"/>
+<circle cx="294.000" cy="119.200" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="294.000" y="119.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">6</text>
+<line x1="289.425" y1="118.718" x2="202.800" y2="109.600" stroke="#000000" stroke-width="0.18"/>
+<polygon points="202.800,109.600 205.030,109.433 204.946,110.228" fill="#000000" stroke="none"/>
+<circle cx="294.000" cy="162.400" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="294.000" y="162.400" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">9</text>
+<line x1="289.423" y1="161.942" x2="246.000" y2="157.600" stroke="#000000" stroke-width="0.18"/>
+<polygon points="246.000,157.600 248.229,157.421 248.149,158.217" fill="#000000" stroke="none"/>
+<circle cx="6.000" cy="205.600" r="4.600" fill="none" stroke="#000000" stroke-width="0.18"/>
+<text x="6.000" y="205.600" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central">16</text>
+<line x1="10.486" y1="206.619" x2="111.600" y2="229.600" stroke="#000000" stroke-width="0.18"/>
+<polygon points="111.600,229.600 109.366,229.502 109.543,228.722" fill="#000000" stroke="none"/>
+<text x="150.000" y="264.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="4.410" text-anchor="middle" dominant-baseline="central" font-weight="bold">俯视图</text>
+<line x1="34.800" y1="559.200" x2="265.200" y2="559.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="265.200" y1="559.200" x2="265.200" y2="328.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="265.200" y1="328.800" x2="34.800" y2="328.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="34.800" y1="328.800" x2="34.800" y2="559.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="520.800" x2="255.600" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="520.800" x2="255.600" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="367.200" x2="44.400" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="367.200" x2="44.400" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="520.800" x2="54.000" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="520.800" x2="54.000" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="367.200" x2="44.400" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="44.400" y1="367.200" x2="44.400" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="66.000" y1="489.600" x2="75.600" y2="489.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="489.600" x2="75.600" y2="398.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="398.400" x2="66.000" y2="398.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="66.000" y1="398.400" x2="66.000" y2="489.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="520.800" x2="246.000" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="520.800" x2="246.000" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="367.200" x2="255.600" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="255.600" y1="367.200" x2="255.600" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="234.000" y1="489.600" x2="224.400" y2="489.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="489.600" x2="224.400" y2="398.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="398.400" x2="234.000" y2="398.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="234.000" y1="398.400" x2="234.000" y2="489.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="520.800" x2="246.000" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="520.800" x2="246.000" y2="511.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="511.200" x2="54.000" y2="511.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="511.200" x2="54.000" y2="520.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="376.800" x2="246.000" y2="376.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="376.800" x2="246.000" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="246.000" y1="367.200" x2="54.000" y2="367.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="54.000" y1="367.200" x2="54.000" y2="376.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="480.000" x2="224.400" y2="480.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="480.000" x2="224.400" y2="475.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="475.200" x2="75.600" y2="475.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="475.200" x2="75.600" y2="480.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="408.000" x2="224.400" y2="408.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="408.000" x2="224.400" y2="412.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="224.400" y1="412.800" x2="75.600" y2="412.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="75.600" y1="412.800" x2="75.600" y2="408.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="78.000" y1="453.600" x2="222.000" y2="453.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="222.000" y1="453.600" x2="222.000" y2="434.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="222.000" y1="434.400" x2="78.000" y2="434.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="78.000" y1="434.400" x2="78.000" y2="453.600" stroke="#000000" stroke-width="0.3"/>
+<line x1="130.800" y1="463.200" x2="169.200" y2="463.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="169.200" y1="463.200" x2="169.200" y2="424.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="169.200" y1="424.800" x2="130.800" y2="424.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="130.800" y1="424.800" x2="130.800" y2="463.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="140.400" y1="472.800" x2="159.600" y2="472.800" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="159.600" y1="472.800" x2="159.600" y2="415.200" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="159.600" y1="415.200" x2="140.400" y2="415.200" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="140.400" y1="415.200" x2="140.400" y2="472.800" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<circle cx="54.000" cy="540.000" r="4.320" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="47.280" y1="540.000" x2="60.720" y2="540.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="54.000" y1="546.720" x2="54.000" y2="533.280" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<circle cx="54.000" cy="348.000" r="4.320" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="47.280" y1="348.000" x2="60.720" y2="348.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="54.000" y1="354.720" x2="54.000" y2="341.280" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<circle cx="246.000" cy="540.000" r="4.320" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="239.280" y1="540.000" x2="252.720" y2="540.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="246.000" y1="546.720" x2="246.000" y2="533.280" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<circle cx="246.000" cy="348.000" r="4.320" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="239.280" y1="348.000" x2="252.720" y2="348.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="246.000" y1="354.720" x2="246.000" y2="341.280" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="30.000" y1="444.000" x2="270.000" y2="444.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="150.000" y1="564.000" x2="150.000" y2="324.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="34.800" y1="559.200" x2="34.800" y2="573.200" stroke="#000000" stroke-width="0.18"/>
+<line x1="265.200" y1="559.200" x2="265.200" y2="573.200" stroke="#000000" stroke-width="0.18"/>
+<line x1="34.800" y1="571.200" x2="265.200" y2="571.200" stroke="#000000" stroke-width="0.18"/>
+<polygon points="34.800,571.200 37.300,570.750 37.300,571.650" fill="#000000" stroke="none"/>
+<polygon points="265.200,571.200 262.700,571.650 262.700,570.750" fill="#000000" stroke="none"/>
+<text x="150.000" y="570.100" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge">480</text>
+<line x1="44.400" y1="367.200" x2="44.400" y2="350.800" stroke="#000000" stroke-width="0.18"/>
+<line x1="255.600" y1="367.200" x2="255.600" y2="350.800" stroke="#000000" stroke-width="0.18"/>
+<line x1="44.400" y1="352.800" x2="255.600" y2="352.800" stroke="#000000" stroke-width="0.18"/>
+<polygon points="44.400,352.800 46.900,352.350 46.900,353.250" fill="#000000" stroke="none"/>
+<polygon points="255.600,352.800 253.100,353.250 253.100,352.350" fill="#000000" stroke="none"/>
+<text x="150.000" y="351.700" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge">440</text>
+<line x1="255.600" y1="520.800" x2="268.000" y2="520.800" stroke="#000000" stroke-width="0.18"/>
+<line x1="255.600" y1="367.200" x2="268.000" y2="367.200" stroke="#000000" stroke-width="0.18"/>
+<line x1="270.000" y1="520.800" x2="270.000" y2="367.200" stroke="#000000" stroke-width="0.18"/>
+<polygon points="270.000,520.800 269.550,518.300 270.450,518.300" fill="#000000" stroke="none"/>
+<polygon points="270.000,367.200 270.450,369.700 269.550,369.700" fill="#000000" stroke="none"/>
+<text x="271.800" y="444.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge" transform="rotate(-90.000 271.800 444.000)">320</text>
+<text x="150.000" y="547.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">4×φ18 安装孔，孔距 400×400</text>
+<text x="150.000" y="266.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">飞轮宽 40；内框深 190；外框深 320</text>
+<text x="430.000" y="27.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.990" text-anchor="middle" dominant-baseline="central" font-weight="bold">左视图（拆去左立板）</text>
+<line x1="314.800" y1="244.000" x2="545.200" y2="244.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="545.200" y1="244.000" x2="545.200" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="545.200" y1="234.400" x2="314.800" y2="234.400" stroke="#000000" stroke-width="0.3"/>
+<line x1="314.800" y1="234.400" x2="314.800" y2="244.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="353.200" y1="219.040" x2="506.800" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="506.800" y1="219.040" x2="506.800" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="506.800" y1="52.000" x2="353.200" y2="52.000" stroke="#000000" stroke-width="0.3"/>
+<line x1="353.200" y1="52.000" x2="353.200" y2="219.040" stroke="#000000" stroke-width="0.3"/>
+<line x1="384.400" y1="191.200" x2="475.600" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<line x1="475.600" y1="191.200" x2="475.600" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="475.600" y1="80.800" x2="384.400" y2="80.800" stroke="#000000" stroke-width="0.3"/>
+<line x1="384.400" y1="80.800" x2="384.400" y2="191.200" stroke="#000000" stroke-width="0.3"/>
+<circle cx="430.000" cy="136.000" r="72.000" fill="none" stroke="#000000" stroke-width="0.3"/>
+<circle cx="430.000" cy="136.000" r="38.400" fill="none" stroke="#000000" stroke-width="0.3"/>
+<circle cx="430.000" cy="136.000" r="19.200" fill="none" stroke="#000000" stroke-width="0.3"/>
+<line x1="410.800" y1="234.400" x2="449.200" y2="234.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="449.200" y1="234.400" x2="449.200" y2="219.040" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="449.200" y1="219.040" x2="410.800" y2="219.040" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="410.800" y1="219.040" x2="410.800" y2="234.400" stroke="#000000" stroke-width="0.18" stroke-dasharray="4 2"/>
+<line x1="353.200" y1="136.000" x2="506.800" y2="136.000" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="430.000" y1="212.800" x2="430.000" y2="59.200" stroke="#c00000" stroke-width="0.18" stroke-dasharray="10 2 2 2"/>
+<line x1="353.200" y1="52.000" x2="353.200" y2="31.760" stroke="#000000" stroke-width="0.18"/>
+<line x1="506.800" y1="52.000" x2="506.800" y2="31.760" stroke="#000000" stroke-width="0.18"/>
+<line x1="353.200" y1="33.760" x2="506.800" y2="33.760" stroke="#000000" stroke-width="0.18"/>
+<polygon points="353.200,33.760 355.700,33.310 355.700,34.210" fill="#000000" stroke="none"/>
+<polygon points="506.800,33.760 504.300,34.210 504.300,33.310" fill="#000000" stroke="none"/>
+<text x="430.000" y="32.660" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge">320</text>
+<line x1="506.800" y1="219.040" x2="521.600" y2="219.040" stroke="#000000" stroke-width="0.18"/>
+<line x1="506.800" y1="52.000" x2="521.600" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<line x1="523.600" y1="219.040" x2="523.600" y2="52.000" stroke="#000000" stroke-width="0.18"/>
+<polygon points="523.600,219.040 523.150,216.540 524.050,216.540" fill="#000000" stroke="none"/>
+<polygon points="523.600,52.000 524.050,54.500 523.150,54.500" fill="#000000" stroke="none"/>
+<text x="525.400" y="135.520" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge" transform="rotate(-90.000 525.400 135.520)">348</text>
+<line x1="314.800" y1="244.000" x2="314.800" y2="257.520" stroke="#000000" stroke-width="0.18"/>
+<line x1="545.200" y1="244.000" x2="545.200" y2="257.520" stroke="#000000" stroke-width="0.18"/>
+<line x1="314.800" y1="255.520" x2="545.200" y2="255.520" stroke="#000000" stroke-width="0.18"/>
+<polygon points="314.800,255.520 317.300,255.070 317.300,255.970" fill="#000000" stroke="none"/>
+<polygon points="545.200,255.520 542.700,255.970 542.700,255.070" fill="#000000" stroke="none"/>
+<text x="430.000" y="254.420" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.940" text-anchor="middle" dominant-baseline="text-after-edge">480</text>
+<text x="482.800" y="76.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.625" text-anchor="start" dominant-baseline="central">飞轮 φ300</text>
+<line x1="492.425" y1="76.000" x2="475.600" y2="109.600" stroke="#000000" stroke-width="0.18"/>
+<polygon points="475.600,109.600 476.227,107.454 476.943,107.812" fill="#000000" stroke="none"/>
+<text x="372.400" y="167.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="start" dominant-baseline="central">内框 190×230</text>
+<line x1="385.600" y1="167.200" x2="396.400" y2="162.400" stroke="#000000" stroke-width="0.18"/>
+<polygon points="396.400,162.400 394.552,163.659 394.227,162.928" fill="#000000" stroke="none"/>
+<line x1="588.000" y1="63.000" x2="778.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="63.000" x2="778.000" y2="52.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="52.000" x2="588.000" y2="52.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="52.000" x2="588.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<text x="683.000" y="57.500" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.150" text-anchor="middle" dominant-baseline="central" font-weight="bold">机械 BOM（台架配置）</text>
+<line x1="588.000" y1="71.000" x2="598.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="71.000" x2="598.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="63.000" x2="588.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="63.000" x2="588.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">序号</text>
+<line x1="598.000" y1="71.000" x2="618.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="71.000" x2="618.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="63.000" x2="598.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="63.000" x2="598.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="608.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">图号</text>
+<line x1="618.000" y1="71.000" x2="656.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="71.000" x2="656.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="63.000" x2="618.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="63.000" x2="618.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="637.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">名称</text>
+<line x1="656.000" y1="71.000" x2="718.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="71.000" x2="718.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="63.000" x2="656.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="63.000" x2="656.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="687.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">规格/型号</text>
+<line x1="718.000" y1="71.000" x2="744.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="71.000" x2="744.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="63.000" x2="718.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="63.000" x2="718.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="731.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">材料</text>
+<line x1="744.000" y1="71.000" x2="754.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="71.000" x2="754.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="63.000" x2="744.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="63.000" x2="744.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">数量</text>
+<line x1="754.000" y1="71.000" x2="766.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="71.000" x2="766.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="63.000" x2="754.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="63.000" x2="754.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">单件</text>
+<line x1="766.000" y1="71.000" x2="778.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="71.000" x2="778.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="63.000" x2="766.000" y2="63.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="63.000" x2="766.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="67.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.520" text-anchor="middle" dominant-baseline="central">总重</text>
+<line x1="588.000" y1="79.000" x2="598.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="79.000" x2="598.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="71.000" x2="588.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="71.000" x2="588.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">01</text>
+<line x1="598.000" y1="79.000" x2="618.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="79.000" x2="618.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="71.000" x2="598.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="71.000" x2="598.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-01</text>
+<line x1="618.000" y1="79.000" x2="656.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="79.000" x2="656.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="71.000" x2="618.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="71.000" x2="618.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">底板</text>
+<line x1="656.000" y1="79.000" x2="718.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="79.000" x2="718.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="71.000" x2="656.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="71.000" x2="656.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">480×480×20</text>
+<line x1="718.000" y1="79.000" x2="744.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="79.000" x2="744.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="71.000" x2="718.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="71.000" x2="718.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">Q235A</text>
+<line x1="744.000" y1="79.000" x2="754.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="79.000" x2="754.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="71.000" x2="744.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="71.000" x2="744.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="79.000" x2="766.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="79.000" x2="766.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="71.000" x2="754.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="71.000" x2="754.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">36.17</text>
+<line x1="766.000" y1="79.000" x2="778.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="79.000" x2="778.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="71.000" x2="766.000" y2="71.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="71.000" x2="766.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="75.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">36.2</text>
+<line x1="588.000" y1="87.000" x2="598.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="87.000" x2="598.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="79.000" x2="588.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="79.000" x2="588.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">02</text>
+<line x1="598.000" y1="87.000" x2="618.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="87.000" x2="618.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="79.000" x2="598.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="79.000" x2="598.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-02</text>
+<line x1="618.000" y1="87.000" x2="656.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="87.000" x2="656.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="79.000" x2="618.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="79.000" x2="618.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">转台轴承</text>
+<line x1="656.000" y1="87.000" x2="718.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="87.000" x2="718.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="79.000" x2="656.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="79.000" x2="656.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ180/φ100×20</text>
+<line x1="718.000" y1="87.000" x2="744.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="87.000" x2="744.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="79.000" x2="718.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="79.000" x2="718.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">GCr15</text>
+<line x1="744.000" y1="87.000" x2="754.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="87.000" x2="754.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="79.000" x2="744.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="79.000" x2="744.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="87.000" x2="766.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="87.000" x2="766.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="79.000" x2="754.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="79.000" x2="754.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">3.00</text>
+<line x1="766.000" y1="87.000" x2="778.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="87.000" x2="778.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="79.000" x2="766.000" y2="79.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="79.000" x2="766.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="83.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">3.0</text>
+<line x1="588.000" y1="95.000" x2="598.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="95.000" x2="598.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="87.000" x2="588.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="87.000" x2="588.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">03</text>
+<line x1="598.000" y1="95.000" x2="618.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="95.000" x2="618.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="87.000" x2="598.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="87.000" x2="598.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-03</text>
+<line x1="618.000" y1="95.000" x2="656.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="95.000" x2="656.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="87.000" x2="618.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="87.000" x2="618.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">转台法兰</text>
+<line x1="656.000" y1="95.000" x2="718.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="95.000" x2="718.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="87.000" x2="656.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="87.000" x2="656.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ160×12</text>
+<line x1="718.000" y1="95.000" x2="744.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="95.000" x2="744.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="87.000" x2="718.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="87.000" x2="718.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">45钢</text>
+<line x1="744.000" y1="95.000" x2="754.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="95.000" x2="754.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="87.000" x2="744.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="87.000" x2="744.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="95.000" x2="766.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="95.000" x2="766.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="87.000" x2="754.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="87.000" x2="754.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1.89</text>
+<line x1="766.000" y1="95.000" x2="778.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="95.000" x2="778.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="87.000" x2="766.000" y2="87.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="87.000" x2="766.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="91.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1.9</text>
+<line x1="588.000" y1="103.000" x2="598.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="103.000" x2="598.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="95.000" x2="588.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="95.000" x2="588.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">04</text>
+<line x1="598.000" y1="103.000" x2="618.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="103.000" x2="618.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="95.000" x2="598.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="95.000" x2="598.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-04</text>
+<line x1="618.000" y1="103.000" x2="656.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="103.000" x2="656.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="95.000" x2="618.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="95.000" x2="618.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">外框架</text>
+<line x1="656.000" y1="103.000" x2="718.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="103.000" x2="718.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="95.000" x2="656.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="95.000" x2="656.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">440×320×348</text>
+<line x1="718.000" y1="103.000" x2="744.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="103.000" x2="744.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="95.000" x2="718.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="95.000" x2="718.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">6061-T6</text>
+<line x1="744.000" y1="103.000" x2="754.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="103.000" x2="754.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="95.000" x2="744.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="95.000" x2="744.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="103.000" x2="766.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="103.000" x2="766.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="95.000" x2="754.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="95.000" x2="754.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">25.85</text>
+<line x1="766.000" y1="103.000" x2="778.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="103.000" x2="778.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="95.000" x2="766.000" y2="95.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="95.000" x2="766.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="99.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">25.9</text>
+<line x1="588.000" y1="111.000" x2="598.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="111.000" x2="598.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="103.000" x2="588.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="103.000" x2="588.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">05</text>
+<line x1="598.000" y1="111.000" x2="618.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="111.000" x2="618.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="103.000" x2="598.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="103.000" x2="598.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-05</text>
+<line x1="618.000" y1="111.000" x2="656.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="111.000" x2="656.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="103.000" x2="618.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="103.000" x2="618.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">内框架</text>
+<line x1="656.000" y1="111.000" x2="718.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="111.000" x2="718.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="103.000" x2="656.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="103.000" x2="656.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">350×190×230</text>
+<line x1="718.000" y1="111.000" x2="744.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="111.000" x2="744.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="103.000" x2="718.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="103.000" x2="718.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">6061-T6</text>
+<line x1="744.000" y1="111.000" x2="754.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="111.000" x2="754.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="103.000" x2="744.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="103.000" x2="744.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="111.000" x2="766.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="111.000" x2="766.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="103.000" x2="754.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="103.000" x2="754.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">7.40</text>
+<line x1="766.000" y1="111.000" x2="778.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="111.000" x2="778.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="103.000" x2="766.000" y2="103.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="103.000" x2="766.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="107.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">7.4</text>
+<line x1="588.000" y1="119.000" x2="598.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="119.000" x2="598.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="111.000" x2="588.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="111.000" x2="588.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">06</text>
+<line x1="598.000" y1="119.000" x2="618.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="119.000" x2="618.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="111.000" x2="598.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="111.000" x2="598.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-06</text>
+<line x1="618.000" y1="119.000" x2="656.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="119.000" x2="656.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="111.000" x2="618.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="111.000" x2="618.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">飞轮</text>
+<line x1="656.000" y1="119.000" x2="718.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="119.000" x2="718.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="111.000" x2="656.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="111.000" x2="656.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ300×40</text>
+<line x1="718.000" y1="119.000" x2="744.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="119.000" x2="744.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="111.000" x2="718.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="111.000" x2="718.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">40Cr</text>
+<line x1="744.000" y1="119.000" x2="754.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="119.000" x2="754.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="111.000" x2="744.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="111.000" x2="744.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="119.000" x2="766.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="119.000" x2="766.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="111.000" x2="754.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="111.000" x2="754.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">22.20</text>
+<line x1="766.000" y1="119.000" x2="778.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="119.000" x2="778.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="111.000" x2="766.000" y2="111.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="111.000" x2="766.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="115.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">22.2</text>
+<line x1="588.000" y1="127.000" x2="598.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="127.000" x2="598.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="119.000" x2="588.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="119.000" x2="588.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">07</text>
+<line x1="598.000" y1="127.000" x2="618.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="127.000" x2="618.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="119.000" x2="598.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="119.000" x2="598.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-07</text>
+<line x1="618.000" y1="127.000" x2="656.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="127.000" x2="656.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="119.000" x2="618.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="119.000" x2="618.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">飞轮轮毂</text>
+<line x1="656.000" y1="127.000" x2="718.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="127.000" x2="718.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="119.000" x2="656.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="119.000" x2="656.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ80/φ40×80</text>
+<line x1="718.000" y1="127.000" x2="744.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="127.000" x2="744.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="119.000" x2="718.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="119.000" x2="718.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">40Cr</text>
+<line x1="744.000" y1="127.000" x2="754.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="127.000" x2="754.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="119.000" x2="744.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="119.000" x2="744.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="127.000" x2="766.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="127.000" x2="766.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="119.000" x2="754.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="119.000" x2="754.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">2.37</text>
+<line x1="766.000" y1="127.000" x2="778.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="127.000" x2="778.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="119.000" x2="766.000" y2="119.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="119.000" x2="766.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="123.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">2.4</text>
+<line x1="588.000" y1="135.000" x2="598.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="135.000" x2="598.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="127.000" x2="588.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="127.000" x2="588.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">08</text>
+<line x1="598.000" y1="135.000" x2="618.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="135.000" x2="618.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="127.000" x2="598.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="127.000" x2="598.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-08</text>
+<line x1="618.000" y1="135.000" x2="656.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="135.000" x2="656.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="127.000" x2="618.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="127.000" x2="618.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">飞轮主轴</text>
+<line x1="656.000" y1="135.000" x2="718.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="135.000" x2="718.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="127.000" x2="656.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="127.000" x2="656.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ40×260</text>
+<line x1="718.000" y1="135.000" x2="744.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="135.000" x2="744.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="127.000" x2="718.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="127.000" x2="718.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">40Cr</text>
+<line x1="744.000" y1="135.000" x2="754.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="135.000" x2="754.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="127.000" x2="744.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="127.000" x2="744.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="135.000" x2="766.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="135.000" x2="766.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="127.000" x2="754.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="127.000" x2="754.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">2.56</text>
+<line x1="766.000" y1="135.000" x2="778.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="135.000" x2="778.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="127.000" x2="766.000" y2="127.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="127.000" x2="766.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="131.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">2.6</text>
+<line x1="588.000" y1="143.000" x2="598.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="143.000" x2="598.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="135.000" x2="588.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="135.000" x2="588.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">09</text>
+<line x1="598.000" y1="143.000" x2="618.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="143.000" x2="618.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="135.000" x2="598.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="135.000" x2="598.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-09</text>
+<line x1="618.000" y1="143.000" x2="656.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="143.000" x2="656.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="135.000" x2="618.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="135.000" x2="618.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">深沟球轴承</text>
+<line x1="656.000" y1="143.000" x2="718.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="143.000" x2="718.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="135.000" x2="656.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="135.000" x2="656.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">6008-2RS</text>
+<line x1="718.000" y1="143.000" x2="744.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="143.000" x2="744.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="135.000" x2="718.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="135.000" x2="718.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">GCr15</text>
+<line x1="744.000" y1="143.000" x2="754.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="143.000" x2="754.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="135.000" x2="744.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="135.000" x2="744.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="754.000" y1="143.000" x2="766.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="143.000" x2="766.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="135.000" x2="754.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="135.000" x2="754.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.14</text>
+<line x1="766.000" y1="143.000" x2="778.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="143.000" x2="778.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="135.000" x2="766.000" y2="135.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="135.000" x2="766.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="139.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.6</text>
+<line x1="588.000" y1="151.000" x2="598.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="151.000" x2="598.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="143.000" x2="588.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="143.000" x2="588.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">10</text>
+<line x1="598.000" y1="151.000" x2="618.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="151.000" x2="618.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="143.000" x2="598.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="143.000" x2="598.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-10</text>
+<line x1="618.000" y1="151.000" x2="656.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="151.000" x2="656.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="143.000" x2="618.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="143.000" x2="618.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">轴承端盖</text>
+<line x1="656.000" y1="151.000" x2="718.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="151.000" x2="718.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="143.000" x2="656.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="143.000" x2="656.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ90×12</text>
+<line x1="718.000" y1="151.000" x2="744.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="151.000" x2="744.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="143.000" x2="718.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="143.000" x2="718.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">6061-T6</text>
+<line x1="744.000" y1="151.000" x2="754.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="151.000" x2="754.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="143.000" x2="744.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="143.000" x2="744.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="754.000" y1="151.000" x2="766.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="151.000" x2="766.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="143.000" x2="754.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="143.000" x2="754.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.22</text>
+<line x1="766.000" y1="151.000" x2="778.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="151.000" x2="778.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="143.000" x2="766.000" y2="143.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="143.000" x2="766.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="147.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.9</text>
+<line x1="588.000" y1="159.000" x2="598.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="159.000" x2="598.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="151.000" x2="588.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="151.000" x2="588.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">11</text>
+<line x1="598.000" y1="159.000" x2="618.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="159.000" x2="618.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="151.000" x2="598.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="151.000" x2="598.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-11</text>
+<line x1="618.000" y1="159.000" x2="656.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="159.000" x2="656.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="151.000" x2="618.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="151.000" x2="618.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">飞轮伺服</text>
+<line x1="656.000" y1="159.000" x2="718.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="159.000" x2="718.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="151.000" x2="656.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="151.000" x2="656.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">2.0 kW/3000 r/min</text>
+<line x1="718.000" y1="159.000" x2="744.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="159.000" x2="744.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="151.000" x2="718.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="151.000" x2="718.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">成品</text>
+<line x1="744.000" y1="159.000" x2="754.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="159.000" x2="754.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="151.000" x2="744.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="151.000" x2="744.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="159.000" x2="766.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="159.000" x2="766.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="151.000" x2="754.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="151.000" x2="754.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">5.50</text>
+<line x1="766.000" y1="159.000" x2="778.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="159.000" x2="778.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="151.000" x2="766.000" y2="151.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="151.000" x2="766.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="155.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">5.5</text>
+<line x1="588.000" y1="167.000" x2="598.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="167.000" x2="598.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="159.000" x2="588.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="159.000" x2="588.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">12</text>
+<line x1="598.000" y1="167.000" x2="618.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="167.000" x2="618.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="159.000" x2="598.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="159.000" x2="598.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-12</text>
+<line x1="618.000" y1="167.000" x2="656.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="167.000" x2="656.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="159.000" x2="618.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="159.000" x2="618.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">编码器</text>
+<line x1="656.000" y1="167.000" x2="718.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="167.000" x2="718.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="159.000" x2="656.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="159.000" x2="656.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ50×20</text>
+<line x1="718.000" y1="167.000" x2="744.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="167.000" x2="744.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="159.000" x2="718.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="159.000" x2="718.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">成品</text>
+<line x1="744.000" y1="167.000" x2="754.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="167.000" x2="754.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="159.000" x2="744.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="159.000" x2="744.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="167.000" x2="766.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="167.000" x2="766.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="159.000" x2="754.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="159.000" x2="754.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.30</text>
+<line x1="766.000" y1="167.000" x2="778.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="167.000" x2="778.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="159.000" x2="766.000" y2="159.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="159.000" x2="766.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="163.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.3</text>
+<line x1="588.000" y1="175.000" x2="598.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="175.000" x2="598.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="167.000" x2="588.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="167.000" x2="588.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">13</text>
+<line x1="598.000" y1="175.000" x2="618.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="175.000" x2="618.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="167.000" x2="598.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="167.000" x2="598.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-13</text>
+<line x1="618.000" y1="175.000" x2="656.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="175.000" x2="656.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="167.000" x2="618.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="167.000" x2="618.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">内框驱动</text>
+<line x1="656.000" y1="175.000" x2="718.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="175.000" x2="718.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="167.000" x2="656.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="167.000" x2="656.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">400 W+50:1</text>
+<line x1="718.000" y1="175.000" x2="744.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="175.000" x2="744.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="167.000" x2="718.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="167.000" x2="718.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">成品</text>
+<line x1="744.000" y1="175.000" x2="754.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="175.000" x2="754.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="167.000" x2="744.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="167.000" x2="744.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="175.000" x2="766.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="175.000" x2="766.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="167.000" x2="754.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="167.000" x2="754.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">6.00</text>
+<line x1="766.000" y1="175.000" x2="778.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="175.000" x2="778.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="167.000" x2="766.000" y2="167.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="167.000" x2="766.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="171.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">6.0</text>
+<line x1="588.000" y1="183.000" x2="598.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="183.000" x2="598.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="175.000" x2="588.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="175.000" x2="588.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">14</text>
+<line x1="598.000" y1="183.000" x2="618.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="183.000" x2="618.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="175.000" x2="598.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="175.000" x2="598.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-14</text>
+<line x1="618.000" y1="183.000" x2="656.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="183.000" x2="656.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="175.000" x2="618.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="175.000" x2="618.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">内框耳轴</text>
+<line x1="656.000" y1="183.000" x2="718.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="183.000" x2="718.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="175.000" x2="656.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="175.000" x2="656.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">φ40×60</text>
+<line x1="718.000" y1="183.000" x2="744.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="183.000" x2="744.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="175.000" x2="718.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="175.000" x2="718.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">40Cr</text>
+<line x1="744.000" y1="183.000" x2="754.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="183.000" x2="754.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="175.000" x2="744.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="175.000" x2="744.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">2</text>
+<line x1="754.000" y1="183.000" x2="766.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="183.000" x2="766.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="175.000" x2="754.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="175.000" x2="754.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.59</text>
+<line x1="766.000" y1="183.000" x2="778.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="183.000" x2="778.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="175.000" x2="766.000" y2="175.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="175.000" x2="766.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="179.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1.2</text>
+<line x1="588.000" y1="191.000" x2="598.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="191.000" x2="598.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="183.000" x2="588.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="183.000" x2="588.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">15</text>
+<line x1="598.000" y1="191.000" x2="618.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="191.000" x2="618.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="183.000" x2="598.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="183.000" x2="598.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-15</text>
+<line x1="618.000" y1="191.000" x2="656.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="191.000" x2="656.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="183.000" x2="618.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="183.000" x2="618.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">平键</text>
+<line x1="656.000" y1="191.000" x2="718.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="191.000" x2="718.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="183.000" x2="656.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="183.000" x2="656.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">12×8×80</text>
+<line x1="718.000" y1="191.000" x2="744.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="191.000" x2="744.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="183.000" x2="718.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="183.000" x2="718.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">45钢</text>
+<line x1="744.000" y1="191.000" x2="754.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="191.000" x2="754.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="183.000" x2="744.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="183.000" x2="744.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="191.000" x2="766.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="191.000" x2="766.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="183.000" x2="754.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="183.000" x2="754.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.06</text>
+<line x1="766.000" y1="191.000" x2="778.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="191.000" x2="778.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="183.000" x2="766.000" y2="183.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="183.000" x2="766.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="187.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.1</text>
+<line x1="588.000" y1="199.000" x2="598.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="199.000" x2="598.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="191.000" x2="588.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="191.000" x2="588.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">16</text>
+<line x1="598.000" y1="199.000" x2="618.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="199.000" x2="618.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="191.000" x2="598.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="191.000" x2="598.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-16</text>
+<line x1="618.000" y1="199.000" x2="656.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="199.000" x2="656.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="191.000" x2="618.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="191.000" x2="618.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">外框驱动</text>
+<line x1="656.000" y1="199.000" x2="718.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="199.000" x2="718.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="191.000" x2="656.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="191.000" x2="656.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">750 W+50:1</text>
+<line x1="718.000" y1="199.000" x2="744.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="199.000" x2="744.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="191.000" x2="718.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="191.000" x2="718.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">成品</text>
+<line x1="744.000" y1="199.000" x2="754.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="199.000" x2="754.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="191.000" x2="744.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="191.000" x2="744.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="199.000" x2="766.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="199.000" x2="766.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="191.000" x2="754.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="191.000" x2="754.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">8.00</text>
+<line x1="766.000" y1="199.000" x2="778.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="199.000" x2="778.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="191.000" x2="766.000" y2="191.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="191.000" x2="766.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="195.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">8.0</text>
+<line x1="588.000" y1="207.000" x2="598.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="207.000" x2="598.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="199.000" x2="588.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="199.000" x2="588.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">17</text>
+<line x1="598.000" y1="207.000" x2="618.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="207.000" x2="618.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="199.000" x2="598.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="199.000" x2="598.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-17</text>
+<line x1="618.000" y1="207.000" x2="656.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="207.000" x2="656.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="199.000" x2="618.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="199.000" x2="618.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">调整垫片</text>
+<line x1="656.000" y1="207.000" x2="718.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="207.000" x2="718.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="199.000" x2="656.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="199.000" x2="656.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">0.1/0.2/0.3</text>
+<line x1="718.000" y1="207.000" x2="744.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="207.000" x2="744.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="199.000" x2="718.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="199.000" x2="718.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">304</text>
+<line x1="744.000" y1="207.000" x2="754.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="207.000" x2="754.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="199.000" x2="744.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="199.000" x2="744.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="207.000" x2="766.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="207.000" x2="766.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="199.000" x2="754.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="199.000" x2="754.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.05</text>
+<line x1="766.000" y1="207.000" x2="778.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="207.000" x2="778.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="199.000" x2="766.000" y2="199.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="199.000" x2="766.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="203.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.1</text>
+<line x1="588.000" y1="215.000" x2="598.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="215.000" x2="598.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="207.000" x2="588.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="207.000" x2="588.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">18</text>
+<line x1="598.000" y1="215.000" x2="618.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="215.000" x2="618.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="207.000" x2="598.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="207.000" x2="598.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-18</text>
+<line x1="618.000" y1="215.000" x2="656.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="215.000" x2="656.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="207.000" x2="618.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="207.000" x2="618.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">防护罩</text>
+<line x1="656.000" y1="215.000" x2="718.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="215.000" x2="718.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="207.000" x2="656.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="207.000" x2="656.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">2 mm 304+PC窗</text>
+<line x1="718.000" y1="215.000" x2="744.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="215.000" x2="744.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="207.000" x2="718.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="207.000" x2="718.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">304/PC</text>
+<line x1="744.000" y1="215.000" x2="754.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="215.000" x2="754.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="207.000" x2="744.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="207.000" x2="744.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="215.000" x2="766.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="215.000" x2="766.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="207.000" x2="754.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="207.000" x2="754.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">8.00</text>
+<line x1="766.000" y1="215.000" x2="778.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="215.000" x2="778.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="207.000" x2="766.000" y2="207.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="207.000" x2="766.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="211.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">8.0</text>
+<line x1="588.000" y1="223.000" x2="598.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="223.000" x2="598.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="215.000" x2="588.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="215.000" x2="588.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">19</text>
+<line x1="598.000" y1="223.000" x2="618.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="223.000" x2="618.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="215.000" x2="598.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="215.000" x2="598.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-19</text>
+<line x1="618.000" y1="223.000" x2="656.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="223.000" x2="656.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="215.000" x2="618.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="215.000" x2="618.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">限位/缓冲</text>
+<line x1="656.000" y1="223.000" x2="718.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="223.000" x2="718.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="215.000" x2="656.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="215.000" x2="656.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">±60°/±90°</text>
+<line x1="718.000" y1="223.000" x2="744.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="223.000" x2="744.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="215.000" x2="718.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="215.000" x2="718.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">304/PU</text>
+<line x1="744.000" y1="223.000" x2="754.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="223.000" x2="754.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="215.000" x2="744.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="215.000" x2="744.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">4</text>
+<line x1="754.000" y1="223.000" x2="766.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="223.000" x2="766.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="215.000" x2="754.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="215.000" x2="754.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.12</text>
+<line x1="766.000" y1="223.000" x2="778.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="223.000" x2="778.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="215.000" x2="766.000" y2="215.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="215.000" x2="766.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="219.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.5</text>
+<line x1="588.000" y1="231.000" x2="598.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="231.000" x2="598.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="223.000" x2="588.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="223.000" x2="588.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">20</text>
+<line x1="598.000" y1="231.000" x2="618.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="231.000" x2="618.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="223.000" x2="598.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="223.000" x2="598.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-20</text>
+<line x1="618.000" y1="231.000" x2="656.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="231.000" x2="656.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="223.000" x2="618.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="223.000" x2="618.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">紧固件</text>
+<line x1="656.000" y1="231.000" x2="718.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="231.000" x2="718.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="223.000" x2="656.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="223.000" x2="656.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">M6~M12 10.9</text>
+<line x1="718.000" y1="231.000" x2="744.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="231.000" x2="744.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="223.000" x2="718.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="223.000" x2="718.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">合金钢</text>
+<line x1="744.000" y1="231.000" x2="754.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="231.000" x2="754.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="223.000" x2="744.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="223.000" x2="744.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="231.000" x2="766.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="231.000" x2="766.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="223.000" x2="754.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="223.000" x2="754.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1.50</text>
+<line x1="766.000" y1="231.000" x2="778.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="231.000" x2="778.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="223.000" x2="766.000" y2="223.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="223.000" x2="766.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="227.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1.5</text>
+<line x1="588.000" y1="239.000" x2="598.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="239.000" x2="598.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="231.000" x2="588.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="588.000" y1="231.000" x2="588.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="593.000" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">21</text>
+<line x1="598.000" y1="239.000" x2="618.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="239.000" x2="618.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="231.000" x2="598.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="598.000" y1="231.000" x2="598.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="599.200" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">CMG-21</text>
+<line x1="618.000" y1="239.000" x2="656.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="239.000" x2="656.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="231.000" x2="618.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="618.000" y1="231.000" x2="618.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="619.200" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">线缆/拖链</text>
+<line x1="656.000" y1="239.000" x2="718.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="239.000" x2="718.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="231.000" x2="656.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="656.000" y1="231.000" x2="656.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="657.200" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">屏蔽线+拖链</text>
+<line x1="718.000" y1="239.000" x2="744.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="239.000" x2="744.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="231.000" x2="718.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="718.000" y1="231.000" x2="718.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="719.200" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="start" dominant-baseline="central">成品</text>
+<line x1="744.000" y1="239.000" x2="754.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="239.000" x2="754.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="231.000" x2="744.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="744.000" y1="231.000" x2="744.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="749.000" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">1</text>
+<line x1="754.000" y1="239.000" x2="766.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="239.000" x2="766.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="231.000" x2="754.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="754.000" y1="231.000" x2="754.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="760.000" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.80</text>
+<line x1="766.000" y1="239.000" x2="778.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="239.000" x2="778.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="778.000" y1="231.000" x2="766.000" y2="231.000" stroke="#000000" stroke-width="0.22"/>
+<line x1="766.000" y1="231.000" x2="766.000" y2="239.000" stroke="#000000" stroke-width="0.22"/>
+<text x="772.000" y="235.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.257" text-anchor="middle" dominant-baseline="central">0.8</text>
+<text x="590.000" y="249.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.730" text-anchor="start" dominant-baseline="central">总质量约 134.8 kg（不含控制柜）</text>
+<text x="590.000" y="265.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="3.360" text-anchor="start" dominant-baseline="central" font-weight="bold">技术要求</text>
+<text x="590.000" y="275.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">1. 外框、内框架 6061-T6 焊后去应力并精加工；轴承孔同轴度 φ0.02。</text>
+<text x="590.000" y="283.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">2. 飞轮 40Cr 调质；动平衡 G2.5，残余不平衡量 ≤1.5 g·mm。</text>
+<text x="590.000" y="291.400" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">3. 飞轮与主轴 12×8×80 平键；轮毂端面跳动 ≤0.02；主轴轴颈 Ra0.8。</text>
+<text x="590.000" y="299.600" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">4. 6008-2RS 采用 H7/k6；端盖与轴承间配 0.1~0.3 mm 调整垫片。</text>
+<text x="590.000" y="307.800" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">5. 外框绕 Z 轴 ±60°，内框绕 X 轴 ±90°；限位块与聚氨酯缓冲可调。</text>
+<text x="590.000" y="316.000" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">6. 飞轮额定 3000 r/min；h=79 N·m·s；仅作台架演示，不得超速。</text>
+<text x="590.000" y="324.200" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">7. 防护罩覆盖前后开口；未装防护罩、未做动平衡不得升速。</text>
+<text x="590.000" y="332.400" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">8. 外框 750 W+50:1、内框 400 W+50:1、飞轮 2.0 kW 伺服；接线见电气图。</text>
+<text x="590.000" y="340.600" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">9. 装配后手动盘车灵活无卡滞；所有紧固件按扭矩表并涂螺纹胶。</text>
+<text x="590.000" y="352.800" font-family="SimSun, Microsoft YaHei, sans-serif" font-size="2.415" text-anchor="start" dominant-baseline="central">注：本图为台架演示配置；全尺寸 h=750 目标见设计说明第 4 节。</text>
+</g>
+</svg>
