@@ -1,6 +1,12 @@
-# 双框架 CMG 电控系统说明（方案级）
+# 双框架 CMG 电控系统说明
 
-本文件对应研究方案第 20—21 周“电控系统开发”交付：主控板、三路伺服驱动、编码器、IMU、电源与保护。按用户要求，**只绘制方案级原理图，不进行 PCB 布局布线**；所有元件值、接插件和型号均为台架样机初选，采购前需按实际供应商手册复核。
+本文件对应研究方案第 20—21 周“电控系统开发”交付：主控板、三路伺服驱动、编码器、IMU、电源与保护。当前已从“方案级方框/接口图”升级为**元器件级电路原理图初稿**（真实元件符号、refdes、参数和网络标号），但**未在 EDA 中完成封装/网表/ERC，不能直接投板**；所有元件值、接插件和型号均为台架样机初选，采购前需按实际供应商手册复核。
+
+## 0. 图纸状态（2026-12-17）
+
+- **可用于汇报**：`hardware/electrical/schematics/block_diagrams/` 下的 6 张 A2 方案框图，说明系统架构、功率流和安全链。
+- **可用于原理图讨论/建 EDA 工程起点**：`hardware/electrical/schematics/` 下的 5 张电路原理图初稿：02A（电源+MCU 核心）、02B（通信/传感器）、02C（安全 IO/模拟量）、03（电源分配/安全保护）、04（电机驱动/反馈）。PNG/PDF 同名，源脚本为 `scripts/electrical_circuits.py`、`scripts/electrical_circuits_more.py`。
+- **不能直接投板**：图纸尚未绑定封装，未做 ERC/DRC，部分子电路（晶振、反馈分压、CAN 终端、ESD）仍需按器件手册补全；需要在 KiCad/Altium 中重绘或导入并完成网表检查。当前环境未安装 KiCad。
 
 ## 1. 系统架构
 
@@ -84,14 +90,14 @@ AC 230V → S4 隔离开关 → F9 C32 → F10 RCD → FL1 EMI → PSU1 48V/100A
 
 | 图号 | 文件 |
 |---|---|
-| CMG-EL-01 | 系统电气架构图 |
-| CMG-EL-02A | 主控板原理图（一）：电源与 MCU 核心 |
-| CMG-EL-02B | 主控板原理图（二）：通信与传感器接口 |
-| CMG-EL-02C | 主控板原理图（三）：安全 IO 与模拟量 |
-| CMG-EL-03 | 电源分配与安全保护原理图 |
-| CMG-EL-04 | 电机驱动与反馈接线图 |
+| CMG-EL-01 | 系统电气架构图（方案框图，`block_diagrams/`） |
+| CMG-EL-02A | 主控板电路原理图（一）：电源与 MCU 核心（元器件级初稿） |
+| CMG-EL-02B | 主控板电路原理图（二）：通信与传感器接口（元器件级初稿） |
+| CMG-EL-02C | 主控板电路原理图（三）：安全 IO 与模拟量（元器件级初稿） |
+| CMG-EL-03 | 电源分配与安全保护电路原理图（元器件级初稿） |
+| CMG-EL-04 | 电机驱动与反馈电路原理图（元器件级初稿） |
 
-图纸文件位于 `hardware/electrical/schematics/`，每张提供 SVG/PNG/PDF；均为**方案级方框/接口级原理图**，不是可直接投板的元器件级网表。主控板若进入 PCB 设计，需补充去耦、晶振匹配、CAN 终端、保护器件、EMC/热设计和 DFM 复核。
+方案框图位于 `hardware/electrical/schematics/block_diagrams/`；电路原理图初稿位于 `hardware/electrical/schematics/`（PNG/PDF，生成脚本见第 8 节）。前者用于汇报，后者用于讨论和在 EDA 中重建工程，**都不能直接投板**。主控板进入 PCB 设计前，需补充去耦、晶振匹配、CAN 终端、保护器件、EMC/热设计、封装/网表/ERC 和 DFM 复核。
 
 ## 7. 验证与限制
 
@@ -122,7 +128,9 @@ AC 230V → S4 隔离开关 → F9 C32 → F10 RCD → FL1 EMI → PSU1 48V/100A
 
 ```powershell
 python -m scripts.electrical_design       # 计算、BOM、CSV/JSON、功率/保护/上电时序图
-python -m scripts.electrical_schematics   # 生成 6 张 SVG/PNG/PDF 图纸
+python -m scripts.electrical_circuits         # 生成 02A 电路原理图初稿
+python -m scripts.electrical_circuits_more    # 生成 02B/02C/03/04 电路原理图初稿
+python -m scripts.electrical_schematics       # 生成 6 张方案框图（block_diagrams/）
 python -m pytest tests/test_electrical.py -q
 ```
 

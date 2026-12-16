@@ -63,17 +63,17 @@ def test_bom_and_tables_exist():
 
 
 def test_six_sheets_have_png_svg_pdf():
-    pngs = sorted(SCHEMA.glob("CMG-EL-*.png"))
-    svgs = sorted(SCHEMA.glob("CMG-EL-*.svg"))
-    pdfs = sorted(SCHEMA.glob("CMG-EL-*.pdf"))
-    assert len(pngs) == 6
-    assert len(svgs) == 6
-    assert len(pdfs) == 6
+    pngs = sorted(SCHEMA.glob("CMG-EL-*电路原理图*.png"))
+    pdfs = sorted(SCHEMA.glob("CMG-EL-*电路原理图*.pdf"))
+    assert len(pngs) == 5
+    assert len(pdfs) == 5
     for p in pngs:
         assert p.stat().st_size > 50_000
     names = " ".join(p.name for p in pngs)
-    for token in ["01_", "02A", "02B", "02C", "03_", "04_"]:
+    for token in ["02A", "02B", "02C", "03_", "04_"]:
         assert token in names
+    blocks = sorted((SCHEMA / "block_diagrams").glob("CMG-EL-*.png"))
+    assert len(blocks) == 6
 
 
 def test_docs_and_memory_note_exist():

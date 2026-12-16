@@ -13,7 +13,8 @@ from pathlib import Path
 import fitz
 
 ROOT = Path(__file__).resolve().parents[1]
-ELEC = ROOT / "hardware" / "electrical" / "schematics"
+ELEC = ROOT / "hardware" / "electrical" / "schematics" / "block_diagrams"
+ELEC.mkdir(parents=True, exist_ok=True)
 
 W, H = 594.0, 420.0  # A2 landscape, mm
 FONT = "Microsoft YaHei, SimSun, sans-serif"
