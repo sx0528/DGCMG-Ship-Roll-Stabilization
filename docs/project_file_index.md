@@ -128,15 +128,15 @@
 | `docs/coupled_system_model.md` | 10.6 KB | 阶段 2 船-CMG 耦合方程、符号/能量验证、结果与局限。 |
 | `docs/electrical_system.md` | 9.5 KB | 阶段 5 电控方案：主控、驱动、电源、安全、BOM 与原理图。 |
 | `docs/fault_tolerant_control.md` | 8.4 KB | 阶段 6 故障诊断/容错设计、阈值、性能与边界。 |
-| `docs/final_verification_report.docx` | 42.4 KB | 阶段 6 最终验证报告 Word 版。 |
-| `docs/final_verification_report.md` | 9.3 KB | 阶段 6 最终验证报告 Markdown：全项目验证结论与边界。 |
+| `docs/final_verification_report.docx` | 42.5 KB | 阶段 6 最终验证报告 Word 版。 |
+| `docs/final_verification_report.md` | 9.5 KB | 阶段 6 最终验证报告 Markdown：全项目验证结论与边界。 |
 | `docs/innovation_study.docx` | 2.28 MB | 阶段 7 创新研究专题报告 Word 版。 |
-| `docs/innovation_study.md` | 12.7 KB | 阶段 7 创新研究专题报告 Markdown（频率、飞轮、初始角、奇异性、MPC）。 |
+| `docs/innovation_study.md` | 12.8 KB | 阶段 7 创新研究专题报告 Markdown（频率、飞轮、初始角、奇异性、MPC）。 |
 | `docs/mechanical_design.md` | 10.2 KB | 阶段 4 机械设计：飞轮、双框架、轴承、电机、BOM、图纸与强度/质量口径。 |
 | `docs/project_file_index.docx` | 67.4 KB | 项目文件索引 Word 版：按 Markdown 索引排版的目录表、文件表和用途说明（由 scripts/generate_file_index_docx.py 生成）。 |
 | `docs/project_file_index.md` | 81.7 KB | 本文件：逐目录、逐文件说明全项目结构与用途（由 scripts/generate_file_index.py 生成）。 |
 | `docs/simulation_experiment_report.docx` | 3.21 MB | 全项目仿真分析报告 Word 版（252 段、11 表、10 图、带标题层级）。 |
-| `docs/simulation_experiment_report.md` | 29.7 KB | 全项目仿真分析报告 Markdown（按大赛模板，含 10 张附图源）。 |
+| `docs/simulation_experiment_report.md` | 30.0 KB | 全项目仿真分析报告 Markdown（按大赛模板，含 10 张附图源）。 |
 
 #### `docs/cmg_model/`
 
