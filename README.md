@@ -153,7 +153,7 @@ results/tables/roll_summary_<case>.json       参数、波浪工况与统计结�
 python -m unittest discover -s tests -v
 ```
 
-包含 4 项横摇基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。加上 CMG 的 10 项自检，当前 `tests/` 共 14 项。
+包含 4 项横摇基础检查：固有周期公式、自由衰减振幅下降、规则波稳态幅值与解析解对比、JONSWAP 有义波高归一化。加上 CMG 本体 10 项、系统耦合 9 项、基础控制器 11 项，当前 `tests/` 共 34 项。
 
 ### 局限
 
@@ -264,6 +264,52 @@ python simulation/coupled_runner.py
 全尺寸 1200 t 单台 CMG 权限不足是量级问题：规则波横摇力矩约 `5.55×10⁵ N·m`，CMG 限幅后最大约 `1500 N·m`。后续需选择增大 `h`、多台阵列或缩比实验台；不能用调增益掩盖。缩比算例是保持 `T_n` 不变的等效惯量缩放，不是几何相似船模。
 
 详细结果、图注、数据字典见 [`results/coupled_ship_cmg/README.md`](results/coupled_ship_cmg/README.md)；MWORKS 互校见 [`results/modelica_validation_coupled/README.md`](results/modelica_validation_coupled/README.md)。
+
+## 基础减摇控制器：PID / LQR（阶段 3 完成）
+
+在系统耦合模型上完成基础控制算法：PID、LQR、单台双框架 CMG 的两通道力矩
+分配、速率/角度限幅与抗积分饱和。对应研究方案第 10—12 周。
+
+```text
+controllers/pid.py                  带抗饱和的 PID 力矩控制器
+controllers/lqr.py                  LQR 增益求解与状态反馈
+controllers/allocator.py            单台 CMG 力矩分配、速率/角度/奇异约束
+models/controlled_coupled.py         六状态受控耦合方程（含累计功）
+simulation/control_runner.py         12 个工况、CSV/JSON/300 dpi 图
+visualization/control_response.py    报告/PPT 图表
+tests/test_controllers.py            11 项控制器/分配器/能量测试
+results/coupled_control/             数据、汇总表、7 张图与 README
+docs/basic_control.md                算法、约束、结果与局限
+modelica/CoupledShipCMGControl.mo    8 个 MWORKS 互校测试台
+results/modelica_validation_control/ MWORKS 原始结果、对比图与误差
+```
+
+运行：
+
+```powershell
+python -m pytest -q
+python -m simulation.control_runner
+python -m scripts.compare_control_mwoks
+```
+
+关键结果（规则波 H=2 m、T=8 s，后 40% 时间最大 φ）：
+
+| 船体 | 关闭 | PID | LQR | 说明 |
+|---|---:|---:|---:|---|
+| 全尺寸 1200 t | 2.605° | 2.602° | 2.605° | 单台 750 N·m·s 权限不足，PID 98% 时间力矩受限 |
+| 缩比 1.2 t 等效 | 2.605° | 0.127° | 0.896° | 外框约 29% 时间到达 ±60° 或速率限幅 |
+
+全尺寸自由衰减后 40% max |φ|：关闭 0.647°、PID 0.631°、LQR 0.647°；缩比
+自由衰减 PID/LQR 分别收敛到 0.001° 和 <0.001°。缩比算例只降低惯性/复原
+刚度，保持 GM、k_xx、ζ 和固有周期不变，用于对比控制律，不是几何相似船模。
+结论仍是：单台 h=750 N·m·s 对 1200 t 全尺寸船权限不足，下一阶段应做多台
+CMG、更大角动量或缩比实验台的方案比较，而不是继续只调 PID/LQR 增益。
+
+MWORKS 8 个测试台全部通过 0 错误检查并完成仿真；与 Python 的 max Δφ 为
+1.7e-8～7.3e-6 rad，max Δτ 为 1.3e-3～0.575 N·m。细节见
+[`docs/basic_control.md`](docs/basic_control.md)、
+[`results/coupled_control/README.md`](results/coupled_control/README.md)、
+[`results/modelica_validation_control/README.md`](results/modelica_validation_control/README.md)。
 
 ## Blender 三维动态演示
 

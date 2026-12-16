@@ -127,7 +127,7 @@ parameter ShipRoll.Components.RollParameters p(
 
 - 本包只依赖 Modelica 内置类型，不依赖 Modelica Standard Library；`M_wave` 使用普通 `input Real` 因果连接器。
 - 目前 MWORKS 版提供**自由衰减**与**规则波**测试台；JONSWAP 不规则波仍由 Python 版 `simulation/simulation_runner.py --case irregular` 提供。`RollBody` 的 `M_wave` 是通用输入，后续可以接外部表格、信号源或自定义不规则波模块。
-- 当前船体模型为线性模型，不含大倾角恢复力非线性、横摇-垂荡耦合、甲板上浪；CMG 与船体横摇的耦合将在下一阶段完成。
+- 当前船体模型为线性模型，不含大倾角恢复力非线性、横摇-垂荡耦合、甲板上浪；船体-CMG 耦合已完成，见下文“系统耦合模型（阶段 2）”与“基础减摇控制器模型（阶段 3）”。
 - 由于本机没有可用的无头 Modelica 编译器，模型需要在 Sysplorer GUI 中做一次“检查模型/仿真”确认；若加载时报错，把报错信息发给我即可修正。
 
 ## 双框架 CMG 本体模型
@@ -198,6 +198,7 @@ python scripts/compare_cmg_mwoks.py
 
 加载顺序：先打开 `ShipRoll.mo`、`CMG.mo`，再打开 `CoupledShipCMG.mo`。
 模型检查已确认：**0 个错误、0 个警告，181 个变量/181 个方程**。
+
 每个测试台运行后立即复制 `Result.msr` 到
 `results/modelica_validation_coupled/raw/<模型名>_Result.msr`；Sysplorer 可能只保留最近两个结果目录。
 
@@ -210,3 +211,47 @@ python -m scripts.compare_coupled_mwoks
 结果见 [`../results/modelica_validation_coupled/README.md`](../results/modelica_validation_coupled/README.md)。
 注意：MWORKS 版使用 `CMGBody.tau_red[1]`，与 Python 的转子主导四状态模型同阶；
 α/τ 的最大瞬时差集中在速率限幅切换处，φ 在四个算例中均吻合到 `1e-5 rad` 量级。
+
+## 基础减摇控制器模型（阶段 3）
+
+`modelica/CoupledShipCMGControl.mo` 是在 `CoupledShipCMG` 的同一套船体 +
+CMG 耦合方程上增加 PID/LQR、力矩分配和约束的 8 个测试台。依赖
+`ShipRoll.mo` 与 `CMG.mo`，加载顺序为：
+
+1. `ShipRoll.mo`
+2. `CMG.mo`
+3. `CoupledShipCMGControl.mo`
+
+包内模型：
+
+| 模型 | 船体 | 工况 | 控制器 |
+|---|---|---|---|
+| `FullRegPID` | 1200 t | 规则波 H=2 m, T=8 s, 120 s | PID |
+| `FullRegLQR` | 1200 t | 规则波, 120 s | LQR |
+| `ScaledRegPID` | 1.2 t 等效 | 规则波, 120 s | PID |
+| `ScaledRegLQR` | 1.2 t 等效 | 规则波, 120 s | LQR |
+| `FullFreePID` / `FullFreeLQR` | 1200 t | 自由衰减 5°, 120 s | PID / LQR |
+| `ScaledFreePID` / `ScaledFreeLQR` | 1.2 t 等效 | 自由衰减 5°, 120 s | PID / LQR |
+
+模型检查：0 错误、0 警告，188 个变量/188 个方程。控制律与 Python 相同：
+
+- PID：`tau_des = -(kp*phi + ki*int_phi + kd*omega)`，
+  `kp=2e5, ki=1e4, kd=4e5`；实际力矩与期望不等时冻结积分；
+- LQR：全尺寸 `k_phi=42.47358970413561, k_omega=789.4679276606477`，
+  缩比 `k_phi=21970.850857625148, k_omega=40152.07950535078`；
+- 分配器：`raw_alpha_dot = tau_des/(h*cos(alpha)*cos(beta))`，速率限幅
+  ±2 rad/s，外框 ±60°、内框 ±90° 限位，内框按 `-beta/tau_beta` 回零；
+- `tau_cmg` 使用 `CMG.Components.CMGBody.tau_red[1]`，与 Python 的简化力矩
+  映射同式。
+
+仿真结果在
+`C:\Users\lzxn\Documents\MWORKS\Simulation\<测试台名>\Result.msr`，复制到
+`results/modelica_validation_control/raw/<测试台名>_Result.msr` 后执行：
+
+```powershell
+python -m scripts.compare_control_mwoks
+```
+
+8 个测试台与 Python 的最大误差见
+[`../results/modelica_validation_control/README.md`](../results/modelica_validation_control/README.md)；
+算法说明见 [`../docs/basic_control.md`](../docs/basic_control.md)。
