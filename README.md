@@ -422,11 +422,11 @@ python -m pytest tests/test_innovation.py -q
 - 关键数字：T=6 s PID 尾段最大 0.444°；T=8 s MPC 0.090° vs PID 0.127°；固定内框 β0=±90° 最差 3.16°，奇异规避最差 0.155°。
 - 限制：T=6 s 时 MPC 因 96.6% 时间饱和反而 0.915°；控制结论只适用于缩比船，单台 h=750 对 1200 t 实船权限不足。
 
-## 仿真实验报告（仿真分析汇总）
+## 全项目仿真分析报告（按大赛模板）
 
-把横摇基准、CMG 本体、船-CMG 耦合、基础控制、故障容错、创新参数与 MWORKS 互校汇总为一份可复现的仿真实验报告：
+按“智能装备数字化建模大赛仿真分析报告模板”组织全项目报告，覆盖作品概述、研究背景、技术路线、设计内容、仿真分析、总结、机械结构、电气系统、故障容错、创新研究、MWORKS 互校与目录交付清单：
 
-- 报告：`docs/simulation_experiment_report.md`（同目录 `DOCX`，含 6 张关键附图）
+- 报告：`docs/simulation_experiment_report.md`（同目录 `DOCX`，含 10 张关键附图）
 - 汇总数据与实验矩阵：`results/simulation_analysis/`
 - 汇总图：`results/simulation_analysis/figures/`（控制器/尺度对比、故障容错汇总、MWORKS 误差包络）
 - 原始分阶段数据：`results/ship_roll_baseline/`、`results/cmg_model/`、`results/coupled_ship_cmg/`、`results/coupled_control/`、`results/fault_tolerant/`、`results/innovation_study/`
@@ -437,7 +437,7 @@ python -m scripts.simulation_analysis
 python -m pytest -q
 ```
 
-口径提醒：台架 h≈79.2 N·m·s 与 1:1000 控制缩比船的 h=750 N·m·s 不混用；全尺寸 1200 t 单台 CMG 权限不足是量级结论；故障工况的 MWORKS 峰值偏差来自事件时刻/开关差异，报告中已单独披露。
+口径提醒：台架 h≈79.2 N·m·s 与 1:1000 控制缩比船的 h=750 N·m·s 不混用；全尺寸 1200 t 单台 CMG 权限不足是量级结论；故障工况的 MWORKS 峰值偏差来自事件时刻/开关差异，报告中已单独披露。`experiments/`、`matlab/`、`hardware/pcb/`、`hardware/firmware/` 当前为预留空目录，不计入已完成交付。
 
 ## License
 
