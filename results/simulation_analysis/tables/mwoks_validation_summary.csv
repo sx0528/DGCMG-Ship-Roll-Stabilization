@@ -1,0 +1,7 @@
+﻿stage,model,cases,max_abs_phi_rad,max_abs_tau_Nm,note,file
+横摇基准,ShipRoll.mo,FreeDecay/RegularWave/Resonant,3.7e-07,,近共振 7.1e-3° 来自 11.647 vs Tn 取整,results/modelica_validation_shiproll/
+CMG 本体,CMG.mo,Maneuver/ZeroPose/SingularitySweep,,4e-09,CSV 12 位有效数字舍入,results/modelica_validation_cmg/
+船-CMG 耦合,CoupledShipCMG.mo,4 工况，120 s,1.8702661184324954e-05,97.60399383112053,全尺寸/缩比、规则/自由衰减,results/modelica_validation_coupled/
+基础控制,CoupledShipCMGControl.mo,8 工况，PID/LQR,7.330183467321033e-06,0.5749565460000667,含事件/限幅,results/modelica_validation_control/
+故障容错,CMGFaultTolerant.mo,8 工况，含故障注入,0.013298373226480364,173.054905055,事件时序/诊断阈值差异导致较大峰值,results/modelica_validation_fault/
+创新代表,CMGInnovationStudy.mo,T=12/h=500/β0=90°,3.8131191964310175e-06,0.11260240929421172,仅三个代表工况，MPC/aware 未入 Modelica,results/modelica_validation_innovation/

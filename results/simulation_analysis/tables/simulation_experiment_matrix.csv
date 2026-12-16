@@ -1,0 +1,9 @@
+﻿group,experiment,setting,cases,key_metric,key_result,source
+E1,一自由度横摇基准,1200 t 全尺寸船,自由衰减/规则波/不规则波/近共振,尾段最大 |φ|,1.666 / 2.605 / 2.814 / 12.726°,results/ship_roll_baseline/
+E2,CMG 本体与力矩映射,h=750 N·m·s,机动/零姿态/奇异扫描,最大数值偏差,≤4e-9（CSV 舍入量级）,results/modelica_validation_cmg/
+E3,船-CMG 耦合,全尺寸 vs 1:1000 缩比,自由衰减/规则波，CMG 开/关,耦合模型一致性,缩比规则波 tail 2.605°（关闭）,results/coupled_ship_cmg/
+E4,基础控制与约束,缩比船，h=750,PID/LQR/MPC，全/缩比，自由/规则,规则波缩比 tail,PID 0.127°；LQR 0.896°,results/coupled_control/
+E5,故障诊断与容错,台架 1.2 t，h=79.2,外框卡滞/传感器冻结/飞轮 h -45%,FTT 相对无 FTT 的 tail 改善,外框卡滞 3.163→3.057°；传感器 2.795→2.750°,results/fault_tolerant/
+E6,创新参数与奇异性,1:1000 缩比，h=79.2–2000,周期 6–16 s，h 扫描，70 组初始角，49×73 奇异网格,尾段最大横摇,PID T=6–16 s ≤0.444°；固定内框 β=±90° 最差 3.157°，aware 0.155°,results/innovation_study/
+E7,MWORKS 互校,Sysplorer 2026b,横摇/CMG/耦合/控制/故障/创新代表,最大偏差,各阶段见 validation_envelope,results/modelica_validation_*/
+E8,MPC 对比,缩比船，h=750,T=8 s，PID/LQR/MPC，受约束分配,tail max,PID 0.1265°，LQR 0.8956°，MPC 0.0903°,results/innovation_study/
