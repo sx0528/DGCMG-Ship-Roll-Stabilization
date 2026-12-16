@@ -80,3 +80,14 @@ def test_docs_and_memory_note_exist():
     assert (ROOT / "docs" / "electrical_system.md").read_text(encoding="utf-8").strip()
     assert (ELEC / "README.md").read_text(encoding="utf-8").strip()
     assert (SCHEMA / "_drawing_spec.md").read_text(encoding="utf-8").strip()
+
+
+def test_kicad_final_schematic_and_erc_clean():
+    kicad = ELEC / "kicad"
+    for name in ["CMG_Controller.kicad_sch", "CMG_Controller.net", "CMG_Controller.pdf", "erc.rpt", "README.md"]:
+        assert (kicad / name).stat().st_size > 0
+    report = (kicad / "erc.rpt").read_text(encoding="utf-8")
+    assert "Errors 0  Warnings 0" in report
+    net = (kicad / "CMG_Controller.net").read_text(encoding="utf-8")
+    for token in ["VCAP1", "VCAP2", "CAN1_H", "CAN1_L", "DRV1_EN", "STO_MON"]:
+        assert token in net

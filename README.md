@@ -369,7 +369,7 @@ python -m scripts.build_mech_cad
 ## 电控系统（阶段 5 完成）
 
 按研究方案第 20—21 周完成主控板、三路电机驱动、编码器、IMU、电源与保护方案。
-早期 6 张 A2 方案框图仍保留在 `hardware/electrical/schematics/block_diagrams/`；此外已补 5 张**元器件级电路原理图初稿**（02A/02B/02C/03/04，schemdraw 生成），但尚未在 KiCad/Altium 中建立封装/网表并做 ERC，不能直接投板。完整说明见
+**最终主控板原理图已在 KiCad 10.0.8 中完成**：`hardware/electrical/kicad/CMG_Controller.kicad_sch`（A0 单页、130 个网络、ERC 0 errors / 0 warnings），配套 `CMG_Controller.pdf`、`svg/`、`CMG_Controller.net`。已补晶振负载电容、反馈分压与 COMP、CAN 终端/ESD、连接器针位；PCB 前仍需绑定 9 个留空封装并布局布线。早期 6 张 A2 方案框图和 5 张 schemdraw 初稿仅作归档。完整说明见
 [`docs/electrical_system.md`](docs/electrical_system.md)，交付包见
 [`hardware/electrical/README.md`](hardware/electrical/README.md)。
 
@@ -381,7 +381,7 @@ python -m scripts.build_mech_cad
 | 反馈 | 4×AS5047P（14 位，0.000383rad/计数）；ICM-42688-P 6 轴 IMU（1kHz） |
 | 安全 | 双通道急停→K3 安全继电器→STO；K1 主接触器；K2+47Ω 预充 |
 | 24V 辅助 | 48→24V/300W 隔离电源，供主控/风扇/继电器/K3 |
-| 图纸 | 6 张 A2 方案框图（`block_diagrams/`）+ 5 张 A2 元器件级电路原理图初稿（PNG/PDF） |
+| 图纸 | **KiCad 最终主控板原理图（A0，ERC 0）**；6 张 A2 方案框图与 5 张 schemdraw 初稿归档 |
 | 清单 | 67 行电气 BOM、功率/保护/IO/线缆表 |
 
 复现：

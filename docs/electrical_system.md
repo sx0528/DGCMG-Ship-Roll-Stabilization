@@ -1,12 +1,13 @@
 # 双框架 CMG 电控系统说明
 
-本文件对应研究方案第 20—21 周“电控系统开发”交付：主控板、三路伺服驱动、编码器、IMU、电源与保护。当前已从“方案级方框/接口图”升级为**元器件级电路原理图初稿**（真实元件符号、refdes、参数和网络标号），但**未在 EDA 中完成封装/网表/ERC，不能直接投板**；所有元件值、接插件和型号均为台架样机初选，采购前需按实际供应商手册复核。
+本文件对应研究方案第 20—21 周“电控系统开发”交付：主控板、三路伺服驱动、编码器、IMU、电源与保护。主控板已在 **KiCad 10.0.8** 中完成**单页 A0 元器件级电路原理图**：`hardware/electrical/kicad/CMG_Controller.kicad_sch`，130 个网络，ERC **0 errors / 0 warnings**。所有元件值、接插件和型号为台架样机初选；正式采购和 PCB 前还需按实际供应商手册复核并补齐封装/布局/DRC。
 
 ## 0. 图纸状态（2026-12-17）
 
-- **可用于汇报**：`hardware/electrical/schematics/block_diagrams/` 下的 6 张 A2 方案框图，说明系统架构、功率流和安全链。
-- **可用于原理图讨论/建 EDA 工程起点**：`hardware/electrical/schematics/` 下的 5 张电路原理图初稿：02A（电源+MCU 核心）、02B（通信/传感器）、02C（安全 IO/模拟量）、03（电源分配/安全保护）、04（电机驱动/反馈）。PNG/PDF 同名，源脚本为 `scripts/electrical_circuits.py`、`scripts/electrical_circuits_more.py`。
-- **不能直接投板**：图纸尚未绑定封装，未做 ERC/DRC，部分子电路（晶振、反馈分压、CAN 终端、ESD）仍需按器件手册补全；需要在 KiCad/Altium 中重绘或导入并完成网表检查。当前环境未安装 KiCad。
+- **最终原理图（PCB 输入）**：`hardware/electrical/kicad/CMG_Controller.kicad_sch`（KiCad 10.0.8，A0 单页），配套 `CMG_Controller.pdf`、`svg/CMG_Controller.svg`、`CMG_Controller.net`、`erc.rpt`；ERC 0 errors / 0 warnings。说明见 `hardware/electrical/kicad/README.md`。
+- **本轮已补齐**：8 MHz 主晶振与 32.768 kHz RTC 及各自负载电容（22 pF / 12 pF）；TPS54360 与 TPS62130 的反馈分压（R6/R7、R10/R11）、COMP 补偿（R29+C30）、EN 分压与 PG 上拉；CAN1/CAN2 的 120Ω 终端与 TVS ESD；J1–J15 的逐针网络和网络标号；J10 改为 6 针（含 STO_MON）；三路驱动器共用 CAN1、独立 EN/STO；VCAP1/VCAP2 各自 2.2uF 去耦；MCU 的 48V 监测通道按 24V 系统改为 24V 监测（ADC0_24V）。
+- **早期初稿/框图（归档）**：`hardware/electrical/schematics/` 下 5 张 schemdraw 电路初稿和 `block_diagrams/` 6 张 A2 方案框图仅作历史与汇报参考，**不能作为 PCB 输入**。
+- **PCB 阶段仍需做**：9 个器件的封装留空（J1 XT60、F1、U2、L1、L2、Y1、Y2、D3、D4），须按采购型号绑定封装；然后完成布局、布线、DRC、载流/热/EMC/安规复核。
 
 ## 1. 系统架构
 
@@ -91,13 +92,14 @@ AC 230V → S4 隔离开关 → F9 C32 → F10 RCD → FL1 EMI → PSU1 48V/100A
 | 图号 | 文件 |
 |---|---|
 | CMG-EL-01 | 系统电气架构图（方案框图，`block_diagrams/`） |
-| CMG-EL-02A | 主控板电路原理图（一）：电源与 MCU 核心（元器件级初稿） |
+| CMG-EL-KICAD | **KiCad 最终主控板原理图**：`hardware/electrical/kicad/CMG_Controller.kicad_sch`（A0，ERC 0） |
+| CMG-EL-02A | 主控板电路原理图（一）：电源与 MCU 核心（早期 schemdraw 初稿） |
 | CMG-EL-02B | 主控板电路原理图（二）：通信与传感器接口（元器件级初稿） |
 | CMG-EL-02C | 主控板电路原理图（三）：安全 IO 与模拟量（元器件级初稿） |
 | CMG-EL-03 | 电源分配与安全保护电路原理图（元器件级初稿） |
 | CMG-EL-04 | 电机驱动与反馈电路原理图（元器件级初稿） |
 
-方案框图位于 `hardware/electrical/schematics/block_diagrams/`；电路原理图初稿位于 `hardware/electrical/schematics/`（PNG/PDF，生成脚本见第 8 节）。前者用于汇报，后者用于讨论和在 EDA 中重建工程，**都不能直接投板**。主控板进入 PCB 设计前，需补充去耦、晶振匹配、CAN 终端、保护器件、EMC/热设计、封装/网表/ERC 和 DFM 复核。
+**PCB 输入以 `hardware/electrical/kicad/CMG_Controller.kicad_sch` 为准**；方案框图位于 `hardware/electrical/schematics/block_diagrams/`，早期电路初稿位于 `hardware/electrical/schematics/`（仅归档）。主控板进入 PCB 设计前，还需补齐上述 9 个空封装并做布局布线、DRC、载流/热/EMC/安规复核。
 
 ## 7. 验证与限制
 
@@ -124,14 +126,22 @@ AC 230V → S4 隔离开关 → F9 C32 → F10 RCD → FL1 EMI → PSU1 48V/100A
 
 也就是说，**RCD、PE、急停/STO 的电气符号和回路在图上；装配、接地测试、漏保动作测试和 STO 验证流程不在原理图中**，本文件第 4 节和后续整机调试清单给出这些要求。需要的话可另补一张《安全与接地施工说明图》。
 
-## 8. 复现
+## 8. 早期 schemdraw 初稿复现（归档）
 
 ```powershell
 python -m scripts.electrical_design       # 计算、BOM、CSV/JSON、功率/保护/上电时序图
-python -m scripts.electrical_circuits         # 生成 02A 电路原理图初稿
-python -m scripts.electrical_circuits_more    # 生成 02B/02C/03/04 电路原理图初稿
+python -m scripts.electrical_circuits         # 生成 02A 早期 schemdraw 初稿（归档）
+python -m scripts.electrical_circuits_more    # 生成 02B/02C/03/04 早期 schemdraw 初稿（归档）
 python -m scripts.electrical_schematics       # 生成 6 张方案框图（block_diagrams/）
 python -m pytest tests/test_electrical.py -q
 ```
 
 输入参数集中在 `scripts/electrical_design.py` 的 `SPEC`/`BOM_ROWS` 与 `scripts/electrical_schematics.py` 的坐标/图纸函数中。
+
+
+## 9. KiCad 最终原理图（2026-12-17）
+
+- 源文件：`hardware/electrical/kicad/CMG_Controller.kicad_sch`；打开后可在 KiCad 中直接编辑、导出网表/PDF、进入 PCB。
+- 验证：`erc.rpt` 为 0 errors / 0 warnings；网表已核对 `+24V_IN`/`+24V_F`/`GND`/`VCAP1`/`VCAP2`/`CAN1_H/L`/`CAN2_H/L`/`COMP`/`STO_MON`/`ADC0_24V`/`DRVx_EN` 等关键网络。
+- 生成与导出命令见 `hardware/electrical/kicad/README.md`。
+- 该版本已包含晶振负载电容、反馈分压、COMP 补偿、PG 上拉、CAN 终端/ESD、连接器针位；**尚未绑定 9 个器件封装，也未做 PCB 布局布线**。
