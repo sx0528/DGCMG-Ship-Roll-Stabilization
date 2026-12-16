@@ -124,7 +124,7 @@
 
 ## 5. 图纸与 BOM
 
-图纸（DXF + SVG + PDF + PNG）位于 `hardware/cad/`：
+图纸（DWG + DXF + SVG + PDF + PNG）位于 `hardware/cad/`：
 
 | 图号 | 文件 | 内容 |
 |---|---|---|

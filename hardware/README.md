@@ -4,7 +4,7 @@
 [`../docs/mechanical_design.md`](../docs/mechanical_design.md)。
 
 ```text
-cad/   机械装配图 + 飞轮/外框/内框/主轴零件图（DXF/SVG/PDF/PNG）
+cad/   机械装配图 + 飞轮/外框/内框/主轴零件图（DWG/DXF/SVG/PDF/PNG）
 bom/   CMG_BOM_v1.xlsx / CMG_BOM_v1.csv
 mech/  计算汇总 JSON、选型表、BOM 速查表
 3d/    Blender .blend、.glb 与三张渲染图
