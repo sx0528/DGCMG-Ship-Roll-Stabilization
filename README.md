@@ -229,6 +229,17 @@ python scripts/compare_cmg_mwoks.py
 
 当前 MWORKS 版提供自由衰减和规则波；JONSWAP 不规则波仍由 Python 版 `--case irregular` 提供，`RollBody` 的 `M_wave` 输入可直接接后续不规则波模块。
 
+## Blender 三维动态演示
+
+双框架 CMG 装配体的 Blender 场景、GLB、8 s 动画和 1600×900 渲染图已生成在 [`visualization/blender/`](visualization/blender/)：
+
+- `CMG_dual_frame_demo.blend`：可编辑场景（外框绕 Z 偏航 ±35°、内框绕 X 滚转 ±15°、飞轮绕 Y 自转）；
+- `renders/CMG_dual_frame_demo.mp4`：1280×720、24 fps、8 s 演示；
+- `renders/CMG_pose_*.png`：三张报告/PPT 用静态渲染；
+- `build_cmg_demo.py`：用 Blender 5.3 一键重建；
+
+详细尺寸、层级和重建命令见 [`visualization/blender/README.md`](visualization/blender/README.md)。
+
 ## License
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。
