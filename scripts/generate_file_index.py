@@ -27,7 +27,6 @@ DIR_DESC = {
     "controllers": "控制算法：PID、LQR、单台双框架 CMG 力矩分配、外框位置伺服。",
     "docs": "项目文档与报告入口；按大赛模板撰写的全项目报告和阶段说明。",
     "docs/cmg_model": "阶段 1 CMG 建模过程与 MWORKS 互校说明。",
-    "docs/figures": "仅保留被 WPS 占用的研究方案副本（清理中）；正式方案见 docs/reference/。",
     "docs/reference": "用户提供的原始研究方案与说明。",
     "docs/templates": "大赛报告模板与模板说明。",
     "hardware": "机械与电控硬件交付包（台架配置）。",
@@ -126,7 +125,6 @@ FILE_DESC = {
     "docs/reference/双框架CMG船舶减摇完整研究方案.docx": "用户提供的原始研究方案（各阶段任务与参数口径依据）。",
     "docs/templates/README.md": "大赛报告模板的来源与用途说明。",
     "docs/templates/competition_report_template.docx": "大赛《仿真分析报告》官方模板（下载自用户提供文件，仅作格式参考）。",
-    "docs/figures/双框架CMG船舶减摇完整研究方案.docx": "与 docs/reference/ 重复的研究方案副本；WPS 关闭后可删除该目录。",
     "archive/README.md": "历史资产归档说明和旧路径→新路径对应表。",
     "archive/legacy_cad/CMG_双框架装配图_A1.bak": "旧版 A1 装配图备份（AutoCAD 自动备份）。",
     "archive/legacy_cad/CMG_双框架装配图_A1.dwg": "旧版 180 mm 深外框 A1 装配图（AutoCAD 可编辑）。",
@@ -564,7 +562,6 @@ def main() -> None:
     lines.append("")
     lines.append("- 当前主线复现、报告、PPT 只使用 `results/`、`hardware/`、`docs/` 中带阶段 README 的当前版本；")
     lines.append("- `archive/` 只保存被替代的历史资产，不作为最终结果引用；")
-    lines.append("- 本文件出现 `docs/figures/` 时，仅因为 WPS 仍占用原始方案副本，关闭 WPS 后该目录会被清理；")
     lines.append("- 表内“作用”列说明每个文件是什么；生成命令/复现命令见 `README.md` 和对应阶段 README。")
     lines.append("")
     lines.append("## 1. 根目录")

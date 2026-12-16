@@ -16,8 +16,7 @@ DGCMG-Ship-Roll-Stabilization/
 │   │   fault_tolerant_control.md / mechanical_design.md  阶段设计与结果说明
 │   ├── cmg_model/                              CMG 建模过程与 MWORKS 互校说明
 │   ├── reference/                              用户提供的原始研究方案
-│   ├── templates/                              大赛报告模板
-│   └── figures/                                仅保留被 WPS 占用的方案副本（见归档说明）
+│   └── templates/                              大赛报告模板
 ├── models/                       船体、飞轮、框架、DGCMG 及耦合系统模型
 ├── controllers/                  PID、LQR、MPC、奇异规避与力矩分配控制器
 ├── simulation/                   波浪激励、仿真运行器、控制/故障/创新算法
