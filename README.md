@@ -406,6 +406,22 @@ python -m scripts.compare_fault_mwoks
 
 关键界限：单台 CMG 的外框卡滞降级收益约 2.4% RMS；传感器冻结约 1.8%；飞轮 h 下降 45% 只能保持可控，不能宣称性能恢复。全尺寸 1200 t 实船单台 CMG 权限不足，已由耦合实验量化，不再把台架收益外推到实船。
 
+## 创新研究（阶段 6）
+
+在 1:1000 惯性/复原刚度缩比船 + h=750 N·m·s CMG 上完成波浪频率、飞轮参数、初始框架角、奇异性与 MPC/奇异性规避研究。
+
+```powershell
+python -m scripts.innovation_study
+python -m scripts.compare_innovation_mwoks
+python -m pytest tests/test_innovation.py -q
+```
+
+- Python 数据/图表：`results/innovation_study/`；图 5 张，含频率扫描、飞轮 h/Js、70 组初始角、49×73 奇异网格、控制器对比。
+- MWORKS 互校：`modelica/CMGInnovationStudy.mo` 三个代表模型（T=12 s、h=500、β0=90° 固定内框），0 errors/0 warnings；对比见 `results/modelica_validation_innovation/`。
+- 报告：`docs/innovation_study.md`（同目录 DOCX）。
+- 关键数字：T=6 s PID 尾段最大 0.444°；T=8 s MPC 0.090° vs PID 0.127°；固定内框 β0=±90° 最差 3.16°，奇异规避最差 0.155°。
+- 限制：T=6 s 时 MPC 因 96.6% 时间饱和反而 0.915°；控制结论只适用于缩比船，单台 h=750 对 1200 t 实船权限不足。
+
 ## License
 
 本项目采用 MIT License，详见 [LICENSE](LICENSE)。

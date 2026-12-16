@@ -1,0 +1,36 @@
+{
+  "n_frequency_cases": 11,
+  "n_flywheel_cases": 8,
+  "n_initial_angle_cases": 70,
+  "n_singularity_points": 3577,
+  "n_controller_cases": 5,
+  "full_ship_natural_period_s": 11.646940512578194,
+  "full_ship_open_loop_peak_deg": 12.748260509663021,
+  "pid_worst_period_s": 6.0,
+  "pid_worst_tail_max_deg": 0.4442604635059773,
+  "pid_best_period_s": 16.0,
+  "pid_best_tail_max_deg": 0.03254716207819954,
+  "mpc_worst_tail_max_deg": 0.9146173951602152,
+  "controller_tail_max": {
+    "CMG off": 2.8215022576984667,
+    "PID + fixed inner": 0.1265245412834534,
+    "PID + aware": 0.12652454136670432,
+    "LQR + aware": 0.8955753940306693,
+    "MPC + aware": 0.09028037059691425
+  },
+  "initial_angle_worst_fixed": 3.1567205515481502,
+  "initial_angle_worst_aware": 0.1552214614106609,
+  "initial_angle_min_authority_aware": 0.4999981007186823,
+  "initial_angle_min_authority_fixed": 5.654836605101594e-08,
+  "singularity_zero_roll_authority_points": [
+    {
+      "alpha_deg": 0.0,
+      "beta_deg": 90.0
+    },
+    {
+      "alpha_deg": 0.0,
+      "beta_deg": -90.0
+    }
+  ],
+  "full_scale_single_cmg_note": "full-scale 1200 t with h=750 has negligible authority; the 1:1000 scaled bench is used for control studies"
+}
